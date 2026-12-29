@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "training": false,
+  "checks": {
+    "job2_pooled_metric_records": 72,
+    "job2_ranked_tasks_recomputed": 29070,
+    "ranking_summary_records": 720,
+    "job1_pooled_metric_records": 88,
+    "job1_nonpositive_records": 44,
+    "descriptor_pooled_metric_records": 3024,
+    "descriptor_prediction_rows": 3716874,
+    "leakage_paired_summary_records": 54,
+    "frozen_predictor_primary_records": 36,
+    "pareto_pooled_metric_records": 60
+  }
+}

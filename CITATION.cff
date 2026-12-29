@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software or its derived meta-dataset, please cite the accompanying manuscript."
 title: "Meta2Perf: Tabular-classifier performance modeling with symbolic regression"
 type: software
-version: 1.0.0
-date-released: 2026-07-29
+version: 2.0.0
+repository-code: "https://github.com/FloderCC/meta2perf-symbolic-regression-hroch"
 authors:
   - family-names: Corona
     given-names: Julio

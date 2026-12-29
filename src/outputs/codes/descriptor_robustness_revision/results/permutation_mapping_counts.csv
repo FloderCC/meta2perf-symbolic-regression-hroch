@@ -1,0 +1,4 @@
+column,draws,unique_mappings,possible_mappings
+Model Type,30,28,120
+Regularization,30,26,120
+Prediction Complexity,30,2,2

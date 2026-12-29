@@ -1,0 +1,66 @@
+dataset,domain,n_rows
+BoTNeTIoT-L01,telecom/network-security,7062606
+DDOS-ANL,telecom/network-security,2160668
+X-IIoTID,telecom/network-security,820834
+IoTID20,telecom/network-security,625783
+5G_Slicing,telecom/network-security,466739
+IoT-DNL,telecom/network-security,477426
+NSL-KDD,telecom/network-security,148517
+RT-IoT2022,telecom/network-security,123117
+QoS-QoE,telecom/network-security,69129
+DeepSlice,telecom/network-security,63167
+NSR,telecom/network-security,31583
+IoT-APD,telecom/network-security,10845
+ASNM-CDX-2009,telecom/network-security,5771
+UNAC,telecom/network-security,389
+KPI-KQI,telecom/network-security,165
+CDC Diabetes Health Indicators,other,253680
+Rain in Australia,other,145460
+Airline Passenger Satisfaction,other,129880
+Secondary Mushroom,other,61069
+Mushroom,other,54035
+Bank Marketing,other,41188
+NATICUSdroid,other,29332
+MAGIC Gamma Telescope,other,19020
+Pulsar,other,17898
+World Air Quality Index by City and Coordinates,other,16695
+Eye State,other,14980
+Body performance,other,13393
+Customer Segmentation Classification,other,10695
+Bank Dataset,other,10000
+Car Insurance Data,other,10000
+Employee Future,other,4653
+TUNADROMD,other,4465
+Predict Students Dropout and Academic Success,other,4424
+Breast Cancer,other,4024
+Apple Quality,other,4000
+Water Quality and Potability,other,3276
+Gender Recognition by Voice,other,3168
+Engineering Placements,other,2966
+Students Performance Dataset,other,2392
+NHANES,other,2278
+Auction Verification,other,2043
+Car Evaluation,other,1728
+Pistachio types detection,other,1718
+Depression,other,1429
+Student Stress Factors,other,1100
+Milk Quality Prediction,other,1059
+Home Loan Approval,other,981
+Mammographic Mass,other,961
+Tic-Tac-Toe Endgame,other,958
+Startup Success Prediction,other,923
+Heart Failure Prediction,other,918
+Diabetes,other,768
+Balance Scale,other,625
+Congressional Voting,other,435
+Cirrhosis Patient Survival Prediction,other,418
+Chronic kidney disease,other,400
+Social Network Ads,other,400
+Differentiated Thyroid Cancer Recurrence,other,383
+Dermatology,other,366
+Disease Symptoms and Patient Profile,other,349
+Haberman Survival,other,306
+Heart attack possibility,other,303
+Z-Alizadeh Sani,other,303
+Iris,other,150
+Cryotherapy,other,90

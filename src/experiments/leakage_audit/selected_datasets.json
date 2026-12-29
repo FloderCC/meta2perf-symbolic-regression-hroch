@@ -1,0 +1,141 @@
+{
+  "rule": "Select before new leakage results: raw size <=100000 rows and <=100 columns; all 25 historical seed/fraction combinations available. Choose five telecom/network-security and five other datasets. Within each domain, use seed-42 shuffled alphabetical names, choosing unseen class counts first, then filling from that order. Use inventory, class-count metadata and configuration keys only; no MCC or predictor scores enter selection. Hash raw CSVs after choosing names, not as a selection criterion.",
+  "seed": 42,
+  "selected_before_new_leakage_results": true,
+  "sources": {
+    "inventory": {
+      "path": "src/day_0/materials/raw_data_inventory.csv",
+      "sha256": "4479caf9104034ae557930bb8e2007d98999db54098394a78b0f71b9a46955ba"
+    },
+    "features": {
+      "path": "src/outputs/metadataset/archived/dataset_metafeatures.csv",
+      "sha256": "9e086f3f99b9b369752ad90ad21cfc0e475a6905d5ac705706709a2199a58e91"
+    },
+    "configurations": {
+      "path": "src/outputs/metadataset/archived/base_classifier_hyperparameters.csv",
+      "sha256": "3e0c0afd1a6a8d5cfc3f750fd80add4233e30fd8593a12d8585261cf60f36691"
+    }
+  },
+  "datasets": [
+    {
+      "dataset": "UNAC",
+      "domain": "telecom/network-security",
+      "n_rows": 389,
+      "n_columns": 23,
+      "classes": 3,
+      "csv_relative_path": "UNAC/output_full.csv",
+      "sha256": "0d703197937a99008ee6cd7309714df3903e04754533599a05c25aeb3dfc1b92",
+      "excluded_columns": [
+        "file"
+      ],
+      "target": "output"
+    },
+    {
+      "dataset": "IoT-APD",
+      "domain": "telecom/network-security",
+      "n_rows": 10845,
+      "n_columns": 17,
+      "classes": 5,
+      "csv_relative_path": "IoT-APD/All_Attacks.csv",
+      "sha256": "5d0c03cb1003987eb959e76cc29cafeddeb3b0a705245f8863e9865bf272ebe9",
+      "excluded_columns": [
+        "second"
+      ],
+      "target": "label"
+    },
+    {
+      "dataset": "NSR",
+      "domain": "telecom/network-security",
+      "n_rows": 31583,
+      "n_columns": 17,
+      "classes": 3,
+      "csv_relative_path": "NSR/train_dataset.csv",
+      "sha256": "fe1317dc4b2d4514758f9649925ccb3926cc03ad03b7c61939719d8d33fc2d1f",
+      "excluded_columns": [],
+      "target": "slice Type"
+    },
+    {
+      "dataset": "QoS-QoE",
+      "domain": "telecom/network-security",
+      "n_rows": 69129,
+      "n_columns": 51,
+      "classes": 3,
+      "csv_relative_path": "QoS-QoE/QoS_QoE_Dataset.csv",
+      "sha256": "694e2c20080d540e535abb33297992b0c76c1b8d713fe108b18c08b7c2505a7e",
+      "excluded_columns": [
+        "RebufferingRatio",
+        "AvgVideoBitRate",
+        "AvgVideoQualityVariation"
+      ],
+      "target": "StallLabel"
+    },
+    {
+      "dataset": "DeepSlice",
+      "domain": "telecom/network-security",
+      "n_rows": 63167,
+      "n_columns": 10,
+      "classes": 3,
+      "csv_relative_path": "DeepSlice/deepslice_data.csv",
+      "sha256": "4d3afcf6b77772de83d7da07a95c823b8065675d9492fb3e56be9eac89f1cfb6",
+      "excluded_columns": [
+        "no"
+      ],
+      "target": "slice Type"
+    },
+    {
+      "dataset": "Heart Failure Prediction",
+      "domain": "other",
+      "n_rows": 918,
+      "n_columns": 12,
+      "classes": 2,
+      "csv_relative_path": "Heart Failure Prediction/heart.csv",
+      "sha256": "948420b084d8a3a0ca42b8419fce9aee175879e43f8aedf712377899a67aa49b",
+      "excluded_columns": [],
+      "target": "HeartDisease"
+    },
+    {
+      "dataset": "Body performance",
+      "domain": "other",
+      "n_rows": 13393,
+      "n_columns": 12,
+      "classes": 4,
+      "csv_relative_path": "Body performance/bodyPerformance.csv",
+      "sha256": "b200de0bdcb1c8f6ca28050286adccb352b7ce2dca9e7d5fea98b9990e50eb8f",
+      "excluded_columns": [],
+      "target": "class"
+    },
+    {
+      "dataset": "Predict Students Dropout and Academic Success",
+      "domain": "other",
+      "n_rows": 4424,
+      "n_columns": 37,
+      "classes": 3,
+      "csv_relative_path": "Predict Students Dropout and Academic Success/data.csv",
+      "sha256": "69bbe7b095fd5c51215339a1e0034d4c53f378a4ec7a2092c7cfa1ea576f1dbb",
+      "excluded_columns": [],
+      "target": "Target"
+    },
+    {
+      "dataset": "Students Performance Dataset",
+      "domain": "other",
+      "n_rows": 2392,
+      "n_columns": 15,
+      "classes": 5,
+      "csv_relative_path": "Students Performance Dataset/Student_performance_data _.csv",
+      "sha256": "211b5cc8fb656bcaf96f6badefd2bd0f2700f8c329f7666a8c93cacd68ce8ce9",
+      "excluded_columns": [],
+      "target": "GradeClass"
+    },
+    {
+      "dataset": "World Air Quality Index by City and Coordinates",
+      "domain": "other",
+      "n_rows": 16695,
+      "n_columns": 14,
+      "classes": 6,
+      "csv_relative_path": "World Air Quality Index by City and Coordinates/AQI and Lat Long of Countries.csv",
+      "sha256": "ad4dd74b48942b597ccefe929f71fc80ec9bcd5804d0204c669f65f351e40542",
+      "excluded_columns": [],
+      "target": "AQI Category"
+    }
+  ]
+}

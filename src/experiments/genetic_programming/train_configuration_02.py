@@ -408,17 +408,29 @@ np.random.seed(BASE_RANDOM_SEED)
 random.seed(BASE_RANDOM_SEED)
 warnings.filterwarnings("ignore")
 
-df = read_meta_dataset(META_DATASET_PATH)
-df = df.drop(columns=["Seed", "Dataset", "Sample Size", "Model"])
-df = df[df["MCC"] > 0]
+if os.environ.get("META2PERF_GROUPED_TRAINING_INPUT"):
+    from pathlib import Path
+    from src.experiments.grouped_cv.protocol import load_engine_training
 
-X = df.iloc[:, :-1]
-y = df.iloc[:, -1]
-GP_CONTEXT = gp_context(META_DATASET_PATH, list(X.columns))
+    X_train, y_train, GP_CONTEXT = load_engine_training(
+        Path(os.environ["META2PERF_GROUPED_TRAINING_INPUT"]))
+    X = pd.DataFrame(X_train, columns=GP_CONTEXT["feature_order"])
+    # The legacy engine logs a second partition. During grouped discovery it
+    # receives training values again, so neither validation nor test data are
+    # consulted by any initialization, evolution, logging or final safety check.
+    X_test, y_test = X_train, y_train
+else:
+    df = read_meta_dataset(META_DATASET_PATH)
+    df = df.drop(columns=["Seed", "Dataset", "Sample Size", "Model"])
+    df = df[df["MCC"] > 0]
 
-X_train, X_test, y_train, y_test = train_test_split_regression(
-    X.values, y.values, test_size=0.2, random_state=BASE_RANDOM_SEED
-)
+    X = df.iloc[:, :-1]
+    y = df.iloc[:, -1]
+    GP_CONTEXT = gp_context(META_DATASET_PATH, list(X.columns))
+
+    X_train, X_test, y_train, y_test = train_test_split_regression(
+        X.values, y.values, test_size=0.2, random_state=BASE_RANDOM_SEED
+    )
 
 df_train = pd.DataFrame(X_train, columns=X.columns)
 df_train["MCC"] = y_train

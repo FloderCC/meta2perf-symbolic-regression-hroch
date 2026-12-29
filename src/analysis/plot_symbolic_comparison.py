@@ -88,7 +88,7 @@ def plot_comparison(targets, predictions: dict[str, np.ndarray], output_dir: Pat
     for axis, name in zip(axes, ("HROCH", "DEAP")):
         values = predictions[name]
         axis.scatter(targets, values, s=8, alpha=.23, edgecolors="none",
-                     color="#145980", rasterized=True)
+                     color="#145980", rasterized=False)
         axis.plot([lower, upper], [lower, upper], "--", color="#B44135",
                   lw=1.3, label="Ideal agreement")
         axis.set(xlabel="Observed MCC", title=titles[name],

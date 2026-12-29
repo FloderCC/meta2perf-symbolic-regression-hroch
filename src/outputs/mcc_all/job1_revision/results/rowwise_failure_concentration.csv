@@ -1,0 +1,12 @@
+population,method,descriptor,fallback_rows,datasets_with_fallback,total_datasets,top_dataset_share_percent,top3_datasets_share_percent,datasets_covering_95_percent_of_fallbacks,evaluation
+all,DEAP_fixed_DE,original,0,0,65,0,0,0,rowwise
+all,DEAP_fixed_EGWO,original,0,0,65,0,0,0,rowwise
+all,DecisionTreeRegressor,original,0,0,65,0,0,0,rowwise
+all,GradientBoostingRegressor,original,0,0,65,0,0,0,rowwise
+all,HROCH_fixed_DE,original,0,0,65,0,0,0,rowwise
+all,HROCH_fixed_EGWO,original,0,0,65,0,0,0,rowwise
+all,HROCH_search,original,0,0,65,0,0,0,rowwise
+all,LinearRegression,original,0,0,65,0,0,0,rowwise
+all,MLPRegressor,original,0,0,65,0,0,0,rowwise
+all,RandomForestRegressor,original,0,0,65,0,0,0,rowwise
+all,training_mean,original,0,0,65,0,0,0,rowwise

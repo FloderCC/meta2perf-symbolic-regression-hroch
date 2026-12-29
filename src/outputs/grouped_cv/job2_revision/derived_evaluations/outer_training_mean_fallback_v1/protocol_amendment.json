@@ -1,0 +1,16 @@
+{
+  "evaluation_policy": "outer_training_mean_fallback_v1",
+  "approved_by": "Mário Antunes",
+  "approval_date": "2026-12-22",
+  "approval_source": "Supervisor message supplied by the user in this conversation",
+  "post_hoc": true,
+  "rule": "Replace a nonfinite prediction with the outer-training mean MCC of its fold and population",
+  "applies_to": "All ten DEAP selections and every other evaluated method",
+  "operators_protected": false,
+  "expressions_constants_configurations_changed": false,
+  "model_selection_repeated": false,
+  "coefficient_refit_repeated": false,
+  "primary": "All held-out rows with fallback",
+  "secondary": "Finite original rows only; explicitly optimistic",
+  "disclosure": "After detecting nonfinite predictions on the outer test sets, we added a prediction fallback: a nonfinite output is replaced with the mean MCC of the corresponding outer-training fold and population. The same rule applies to every DEAP case and every other evaluated method. Selected expressions, fitted constants and configurations are preserved. Primary results include all held-out rows with the fallback; secondary finite-only results exclude the failed rows and are optimistic because they condition on prediction validity. Failure rates are reported as a limitation of expression generalization. This is a post-hoc protocol amendment, not the unchanged prespecified evaluation."
+}

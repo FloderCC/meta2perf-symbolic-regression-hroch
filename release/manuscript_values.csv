@@ -1,0 +1,980 @@
+key,value,formatted_latex,source,source_field,selection,percent
+grouped.positive.HROCH.original.R2,0.25441972422259296,0.254,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; positive; HROCH; original; y_pred,False
+grouped.positive.HROCH.original.MAE,0.1983572646405878,0.198,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; positive; HROCH; original; y_pred,False
+grouped.positive.HROCH.original.sMAPE,0.3763487594460888,0.376,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; positive; HROCH; original; y_pred,False
+grouped.all.HROCH.original.R2,0.25731660450074156,0.257,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; all; HROCH; original; y_pred,False
+grouped.all.HROCH.original.MAE,0.2220299607243981,0.222,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; all; HROCH; original; y_pred,False
+grouped.all.HROCH.original.sMAPE,0.5248204305533503,0.525,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; all; HROCH; original; y_pred,False
+grouped.positive.HROCH.capped.R2,0.30541010588137607,0.305,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; positive; HROCH; capped; y_pred,False
+grouped.positive.HROCH.capped.MAE,0.1826739400511235,0.183,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; positive; HROCH; capped; y_pred,False
+grouped.positive.HROCH.capped.sMAPE,0.3547186487623863,0.355,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; positive; HROCH; capped; y_pred,False
+grouped.all.HROCH.capped.R2,0.3195627031490659,0.320,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; all; HROCH; capped; y_pred,False
+grouped.all.HROCH.capped.MAE,0.21840417995942,0.218,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; all; HROCH; capped; y_pred,False
+grouped.all.HROCH.capped.sMAPE,0.544014127754388,0.544,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; all; HROCH; capped; y_pred,False
+grouped.positive.DEAP.original.R2,0.2735387089715081,0.274,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; positive; DEAP; original; y_pred,False
+grouped.positive.DEAP.original.MAE,0.1861250980770839,0.186,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; positive; DEAP; original; y_pred,False
+grouped.positive.DEAP.original.sMAPE,0.3740690289420019,0.374,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; positive; DEAP; original; y_pred,False
+grouped.all.DEAP.original.R2,0.36505831970629,0.365,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; all; DEAP; original; y_pred,False
+grouped.all.DEAP.original.MAE,0.2045112902886534,0.205,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; all; DEAP; original; y_pred,False
+grouped.all.DEAP.original.sMAPE,0.5635649836802568,0.564,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; all; DEAP; original; y_pred,False
+grouped.positive.RandomForestRegressor.original.R2,0.37432786781046823,0.374,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; positive; RandomForestRegressor; original; y_pred,False
+grouped.positive.RandomForestRegressor.original.MAE,0.1826461316682642,0.183,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; positive; RandomForestRegressor; original; y_pred,False
+grouped.positive.RandomForestRegressor.original.sMAPE,0.3569878658135578,0.357,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; positive; RandomForestRegressor; original; y_pred,False
+grouped.all.RandomForestRegressor.original.R2,0.408750431581516,0.409,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; all; RandomForestRegressor; original; y_pred,False
+grouped.all.RandomForestRegressor.original.MAE,0.2092658624681445,0.209,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; all; RandomForestRegressor; original; y_pred,False
+grouped.all.RandomForestRegressor.original.sMAPE,0.5399092447114202,0.540,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; all; RandomForestRegressor; original; y_pred,False
+grouped.positive.GradientBoostingRegressor.original.R2,0.40473759749123905,0.405,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; positive; GradientBoostingRegressor; original; y_pred,False
+grouped.positive.GradientBoostingRegressor.original.MAE,0.1748431617820333,0.175,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; positive; GradientBoostingRegressor; original; y_pred,False
+grouped.positive.GradientBoostingRegressor.original.sMAPE,0.3461806238268852,0.346,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; positive; GradientBoostingRegressor; original; y_pred,False
+grouped.all.GradientBoostingRegressor.original.R2,0.4479157120645634,0.448,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; all; GradientBoostingRegressor; original; y_pred,False
+grouped.all.GradientBoostingRegressor.original.MAE,0.1995973192542542,0.200,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; all; GradientBoostingRegressor; original; y_pred,False
+grouped.all.GradientBoostingRegressor.original.sMAPE,0.5242583227732952,0.524,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; all; GradientBoostingRegressor; original; y_pred,False
+grouped.positive.DecisionTreeRegressor.original.R2,0.028915942348549994,0.029,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; positive; DecisionTreeRegressor; original; y_pred,False
+grouped.positive.DecisionTreeRegressor.original.MAE,0.2185180533757301,0.219,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; positive; DecisionTreeRegressor; original; y_pred,False
+grouped.positive.DecisionTreeRegressor.original.sMAPE,0.4112464628068153,0.411,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; positive; DecisionTreeRegressor; original; y_pred,False
+grouped.all.DecisionTreeRegressor.original.R2,0.19385386205552413,0.194,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; all; DecisionTreeRegressor; original; y_pred,False
+grouped.all.DecisionTreeRegressor.original.MAE,0.237858000570993,0.238,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; all; DecisionTreeRegressor; original; y_pred,False
+grouped.all.DecisionTreeRegressor.original.sMAPE,0.6099960976007792,0.610,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; all; DecisionTreeRegressor; original; y_pred,False
+grouped.positive.MLPRegressor.original.R2,-0.07959186501666382,-0.080,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; positive; MLPRegressor; original; y_pred,False
+grouped.positive.MLPRegressor.original.MAE,0.249590741561488,0.250,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; positive; MLPRegressor; original; y_pred,False
+grouped.positive.MLPRegressor.original.sMAPE,0.4483376330859721,0.448,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; positive; MLPRegressor; original; y_pred,False
+grouped.all.MLPRegressor.original.R2,-0.12200786935204633,-0.122,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; all; MLPRegressor; original; y_pred,False
+grouped.all.MLPRegressor.original.MAE,0.2996756403738158,0.300,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; all; MLPRegressor; original; y_pred,False
+grouped.all.MLPRegressor.original.sMAPE,0.6514584660014573,0.651,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; all; MLPRegressor; original; y_pred,False
+grouped.positive.LinearRegression.original.R2,-0.22596955705972377,-0.226,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; positive; LinearRegression; original; y_pred,False
+grouped.positive.LinearRegression.original.MAE,0.266399470785558,0.266,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; positive; LinearRegression; original; y_pred,False
+grouped.positive.LinearRegression.original.sMAPE,0.4917535749102003,0.492,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; positive; LinearRegression; original; y_pred,False
+grouped.all.LinearRegression.original.R2,-0.7651718440298845,-0.765,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; all; LinearRegression; original; y_pred,False
+grouped.all.LinearRegression.original.MAE,0.333781149003474,0.334,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; all; LinearRegression; original; y_pred,False
+grouped.all.LinearRegression.original.sMAPE,0.6535138981641442,0.654,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; all; LinearRegression; original; y_pred,False
+grouped.positive.training_mean.original.R2,-0.014128877743053936,-0.014,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; positive; training_mean; original; y_pred,False
+grouped.positive.training_mean.original.MAE,0.2519009794288888,0.252,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; positive; training_mean; original; y_pred,False
+grouped.positive.training_mean.original.sMAPE,0.44487625364021,0.445,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; positive; training_mean; original; y_pred,False
+grouped.all.training_mean.original.R2,-0.008342120632665928,-0.008,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled; all; training_mean; original; y_pred,False
+grouped.all.training_mean.original.MAE,0.2925772516002846,0.293,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,pooled; all; training_mean; original; y_pred,False
+grouped.all.training_mean.original.sMAPE,0.6117167058850609,0.612,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,sMAPE,pooled; all; training_mean; original; y_pred,False
+correlation.positive.pearson.class_ent,0.10152273538078725,0.102,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; class_ent,False
+correlation.positive.pearson.eq_num_attr,-0.388196813828117,-0.388,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; eq_num_attr,False
+correlation.positive.pearson.gravity,0.08841945807835988,0.088,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; gravity,False
+correlation.positive.pearson.inst_to_attr,0.1642404488129057,0.164,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; inst_to_attr,False
+correlation.positive.pearson.nr_attr,-0.008531102296541752,-0.009,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; nr_attr,False
+correlation.positive.pearson.nr_bin,0.12057369553604115,0.121,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; nr_bin,False
+correlation.positive.pearson.nr_class,0.15401464246406593,0.154,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; nr_class,False
+correlation.positive.pearson.nr_cor_attr,0.1641608607126486,0.164,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; nr_cor_attr,False
+correlation.positive.pearson.nr_inst,0.16145110494193615,0.161,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; nr_inst,False
+correlation.positive.pearson.nr_norm,0.0653186766045649,0.065,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; nr_norm,False
+correlation.positive.pearson.nr_outliers,-0.025232249191551218,-0.025,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; nr_outliers,False
+correlation.positive.pearson.ns_ratio,-0.3838007692932349,-0.384,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; ns_ratio,False
+correlation.positive.pearson.Processing Units Number,0.24415569485114552,0.244,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; Processing Units Number,False
+correlation.positive.pearson.Model Type,0.283838766452129,0.284,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; Model Type,False
+correlation.positive.pearson.Training Complexity,0.1951622189590748,0.195,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; Training Complexity,False
+correlation.positive.pearson.Prediction Complexity,-0.3165638694326098,-0.317,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; Prediction Complexity,False
+correlation.positive.pearson.Regularization,-0.21763152287629234,-0.218,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; Regularization,False
+correlation.positive.pearson.Robust to Outliers,0.25443649902719523,0.254,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; Robust to Outliers,False
+correlation.positive.pearson.Representational Capacity,0.17560283224538462,0.176,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; positive; Representational Capacity,False
+correlation.positive.spearman.class_ent,0.15325138366270047,0.153,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; class_ent,False
+correlation.positive.spearman.eq_num_attr,-0.489797400388707,-0.490,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; eq_num_attr,False
+correlation.positive.spearman.gravity,0.06866301148501781,0.069,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; gravity,False
+correlation.positive.spearman.inst_to_attr,0.058536081595905336,0.059,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; inst_to_attr,False
+correlation.positive.spearman.nr_attr,0.10896741181660553,0.109,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; nr_attr,False
+correlation.positive.spearman.nr_bin,0.044018100614974486,0.044,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; nr_bin,False
+correlation.positive.spearman.nr_class,0.19201120871670735,0.192,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; nr_class,False
+correlation.positive.spearman.nr_cor_attr,0.22389999722355539,0.224,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; nr_cor_attr,False
+correlation.positive.spearman.nr_inst,0.09676983476911011,0.097,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; nr_inst,False
+correlation.positive.spearman.nr_norm,0.12064369976630854,0.121,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; nr_norm,False
+correlation.positive.spearman.nr_outliers,0.02908592561681797,0.029,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; nr_outliers,False
+correlation.positive.spearman.ns_ratio,-0.5239262976973859,-0.524,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; ns_ratio,False
+correlation.positive.spearman.Processing Units Number,0.3482220840110298,0.348,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; Processing Units Number,False
+correlation.positive.spearman.Model Type,0.269165021839594,0.269,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; Model Type,False
+correlation.positive.spearman.Training Complexity,0.2242520488327625,0.224,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; Training Complexity,False
+correlation.positive.spearman.Prediction Complexity,-0.3241101390541251,-0.324,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; Prediction Complexity,False
+correlation.positive.spearman.Regularization,-0.2298407932934497,-0.230,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; Regularization,False
+correlation.positive.spearman.Robust to Outliers,0.26116197234650645,0.261,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; Robust to Outliers,False
+correlation.positive.spearman.Representational Capacity,0.20935154030705325,0.209,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; positive; Representational Capacity,False
+correlation.all.pearson.class_ent,0.14012447862003613,0.140,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; class_ent,False
+correlation.all.pearson.eq_num_attr,-0.37128268699713185,-0.371,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; eq_num_attr,False
+correlation.all.pearson.gravity,0.03778498187953739,0.038,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; gravity,False
+correlation.all.pearson.inst_to_attr,0.15108571639969073,0.151,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; inst_to_attr,False
+correlation.all.pearson.nr_attr,-0.007140406903492696,-0.007,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; nr_attr,False
+correlation.all.pearson.nr_bin,0.11214902952183607,0.112,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; nr_bin,False
+correlation.all.pearson.nr_class,0.18514548717878354,0.185,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; nr_class,False
+correlation.all.pearson.nr_cor_attr,0.15861128030231178,0.159,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; nr_cor_attr,False
+correlation.all.pearson.nr_inst,0.14441188995626694,0.144,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; nr_inst,False
+correlation.all.pearson.nr_norm,0.05927166743027545,0.059,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; nr_norm,False
+correlation.all.pearson.nr_outliers,-0.022706446522916583,-0.023,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; nr_outliers,False
+correlation.all.pearson.ns_ratio,-0.3663206027683842,-0.366,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; ns_ratio,False
+correlation.all.pearson.Processing Units Number,0.2652813701650736,0.265,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; Processing Units Number,False
+correlation.all.pearson.Model Type,0.29413055748857087,0.294,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; Model Type,False
+correlation.all.pearson.Training Complexity,0.2657839566946773,0.266,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; Training Complexity,False
+correlation.all.pearson.Prediction Complexity,-0.3709556292729564,-0.371,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; Prediction Complexity,False
+correlation.all.pearson.Regularization,-0.28392072671834223,-0.284,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; Regularization,False
+correlation.all.pearson.Robust to Outliers,0.2801122872104476,0.280,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; Robust to Outliers,False
+correlation.all.pearson.Representational Capacity,0.13597307985772425,0.136,src/outputs/metadataset/archived/meta_dataset.csv,MCC,pearson; all; Representational Capacity,False
+correlation.all.spearman.class_ent,0.1929402641731093,0.193,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; class_ent,False
+correlation.all.spearman.eq_num_attr,-0.4506007063874172,-0.451,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; eq_num_attr,False
+correlation.all.spearman.gravity,-0.012433830398425829,-0.012,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; gravity,False
+correlation.all.spearman.inst_to_attr,0.10130898626662035,0.101,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; inst_to_attr,False
+correlation.all.spearman.nr_attr,0.11456358857745824,0.115,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; nr_attr,False
+correlation.all.spearman.nr_bin,0.04009544217835106,0.040,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; nr_bin,False
+correlation.all.spearman.nr_class,0.2298568822212131,0.230,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; nr_class,False
+correlation.all.spearman.nr_cor_attr,0.2347333764988475,0.235,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; nr_cor_attr,False
+correlation.all.spearman.nr_inst,0.1419819298178536,0.142,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; nr_inst,False
+correlation.all.spearman.nr_norm,0.10851642220292997,0.109,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; nr_norm,False
+correlation.all.spearman.nr_outliers,0.03357224737033514,0.034,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; nr_outliers,False
+correlation.all.spearman.ns_ratio,-0.4939091440187174,-0.494,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; ns_ratio,False
+correlation.all.spearman.Processing Units Number,0.4110743019572569,0.411,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; Processing Units Number,False
+correlation.all.spearman.Model Type,0.28086790165395653,0.281,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; Model Type,False
+correlation.all.spearman.Training Complexity,0.29504769197306874,0.295,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; Training Complexity,False
+correlation.all.spearman.Prediction Complexity,-0.37800820095648086,-0.378,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; Prediction Complexity,False
+correlation.all.spearman.Regularization,-0.29068421292553276,-0.291,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; Regularization,False
+correlation.all.spearman.Robust to Outliers,0.2816169107741937,0.282,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; Robust to Outliers,False
+correlation.all.spearman.Representational Capacity,0.1811864610588617,0.181,src/outputs/metadataset/archived/meta_dataset.csv,MCC,spearman; all; Representational Capacity,False
+selected.HROCH.constants.min,0,0,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/selected_models.json,coefficient_count,HROCH,False
+selected.HROCH.constants.max,3,3,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/selected_models.json,coefficient_count,HROCH,False
+selected.DEAP.constants.min,5,5,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/selected_models.json,coefficient_count,DEAP,False
+selected.DEAP.constants.max,35,35,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/selected_models.json,coefficient_count,DEAP,False
+selected.DEAP.nodes,400,400,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/selected_models.json,equation,all ten selected trees; GP calls and terminals,False
+historical.rowwise.DEAP.R2,0.7063507870241305,0.706,src/outputs/model_evaluation/final/positive/rowwise/metrics.csv,r2,supplied equation; positive; test; raw; selection-inclusive,False
+failure.positive.0.count,0,0,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_rows,DEAP; positive; fold=0,False
+failure.positive.0.rows,4712,"4\,712",src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,prediction_rows,DEAP; positive; fold=0,False
+failure.positive.0.percent,0.0,0.000,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_percent,DEAP; positive; fold=0,False
+failure.all.0.count,0,0,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_rows,DEAP; all; fold=0,False
+failure.all.0.rows,5200,"5\,200",src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,prediction_rows,DEAP; all; fold=0,False
+failure.all.0.percent,0.0,0.000,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_percent,DEAP; all; fold=0,False
+failure.positive.1.count,27,27,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_rows,DEAP; positive; fold=1,False
+failure.positive.1.rows,4618,"4\,618",src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,prediction_rows,DEAP; positive; fold=1,False
+failure.positive.1.percent,0.5846686877436119,0.585,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_percent,DEAP; positive; fold=1,False
+failure.all.1.count,75,75,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_rows,DEAP; all; fold=1,False
+failure.all.1.rows,5200,"5\,200",src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,prediction_rows,DEAP; all; fold=1,False
+failure.all.1.percent,1.4423076923076923,1.442,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_percent,DEAP; all; fold=1,False
+failure.positive.2.count,134,134,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_rows,DEAP; positive; fold=2,False
+failure.positive.2.rows,4671,"4\,671",src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,prediction_rows,DEAP; positive; fold=2,False
+failure.positive.2.percent,2.868764718475701,2.869,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_percent,DEAP; positive; fold=2,False
+failure.all.2.count,204,204,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_rows,DEAP; all; fold=2,False
+failure.all.2.rows,5196,"5\,196",src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,prediction_rows,DEAP; all; fold=2,False
+failure.all.2.percent,3.9260969976905313,3.926,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_percent,DEAP; all; fold=2,False
+failure.positive.3.count,0,0,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_rows,DEAP; positive; fold=3,False
+failure.positive.3.rows,4644,"4\,644",src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,prediction_rows,DEAP; positive; fold=3,False
+failure.positive.3.percent,0.0,0.000,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_percent,DEAP; positive; fold=3,False
+failure.all.3.count,0,0,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_rows,DEAP; all; fold=3,False
+failure.all.3.rows,5120,"5\,120",src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,prediction_rows,DEAP; all; fold=3,False
+failure.all.3.percent,0.0,0.000,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_percent,DEAP; all; fold=3,False
+failure.positive.4.count,110,110,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_rows,DEAP; positive; fold=4,False
+failure.positive.4.rows,4678,"4\,678",src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,prediction_rows,DEAP; positive; fold=4,False
+failure.positive.4.percent,2.3514322359982898,2.351,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_percent,DEAP; positive; fold=4,False
+failure.all.4.count,2,2,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_rows,DEAP; all; fold=4,False
+failure.all.4.rows,5120,"5\,120",src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,prediction_rows,DEAP; all; fold=4,False
+failure.all.4.percent,0.0390625,0.039,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_percent,DEAP; all; fold=4,False
+failure.positive.pooled.count,271,271,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_rows,DEAP; positive; fold=pooled,False
+failure.positive.pooled.rows,23323,"23\,323",src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,prediction_rows,DEAP; positive; fold=pooled,False
+failure.positive.pooled.percent,1.1619431462504823,1.162,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_percent,DEAP; positive; fold=pooled,False
+failure.all.pooled.count,281,281,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_rows,DEAP; all; fold=pooled,False
+failure.all.pooled.rows,25836,"25\,836",src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,prediction_rows,DEAP; all; fold=pooled,False
+failure.all.pooled.percent,1.0876296640346803,1.088,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates.csv,fallback_percent,DEAP; all; fold=pooled,False
+concentration.positive.datasets,7,7,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_concentration.csv,datasets_with_fallback,positive,False
+concentration.positive.top3,77.49077490774907,77.5,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_concentration.csv,top3_datasets_share_percent,positive,False
+concentration.all.datasets,5,5,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_concentration.csv,datasets_with_fallback,all,False
+concentration.all.top3,99.288256227758,99.3,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_concentration.csv,top3_datasets_share_percent,all,False
+concentration.all.asnm.rate,38.63636363636363,38.6,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/failure_rates_by_dataset.csv,fallback_percent,DEAP; all; ASNM-CDX-2009,False
+grouped.all.DEAP.raw.maximum,2.8156347182489367e+211,2.82\times 10^{211},src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,max_abs_prediction,pooled raw complete coverage,False
+grouped.all.DEAP.raw.R2,-2.63899978734114047E+419,-2.64\times 10^{419},src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,pooled raw complete coverage,False
+sensitivity.positive.HROCH.original.y_pred_raw.R2,-1.6006468152352005,-1.601,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,y_pred_raw,False
+sensitivity.positive.HROCH.original.y_pred_raw.MAE,0.2266601419432041,0.227,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,y_pred_raw,False
+sensitivity.positive.HROCH.original.y_pred.R2,0.25441972422259296,0.254,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,y_pred,False
+sensitivity.positive.HROCH.original.y_pred.MAE,0.1983572646405878,0.198,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,y_pred,False
+sensitivity.positive.HROCH.capped.y_pred_raw.R2,0.30541010588137607,0.305,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,y_pred_raw,False
+sensitivity.positive.HROCH.capped.y_pred_raw.MAE,0.1826739400511235,0.183,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,y_pred_raw,False
+sensitivity.positive.HROCH.capped.y_pred.R2,0.30541010588137607,0.305,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,y_pred,False
+sensitivity.positive.HROCH.capped.y_pred.MAE,0.1826739400511235,0.183,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,y_pred,False
+sensitivity.positive.DEAP.original.y_pred_raw.R2,-1.387298495203277,-1.387,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,y_pred_raw,False
+sensitivity.positive.DEAP.original.y_pred_raw.MAE,0.2474165054102804,0.247,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,y_pred_raw,False
+sensitivity.positive.DEAP.original.y_pred.R2,0.2735387089715081,0.274,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,y_pred,False
+sensitivity.positive.DEAP.original.y_pred.MAE,0.1861250980770839,0.186,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,y_pred,False
+sensitivity.positive.LinearRegression.original.y_pred_raw.R2,-38265180.95191118,-3.83\times 10^{7},src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,y_pred_raw,False
+sensitivity.positive.LinearRegression.original.y_pred_raw.MAE,211.22585030624109,211.226,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,y_pred_raw,False
+sensitivity.positive.LinearRegression.original.y_pred.R2,-0.22596955705972377,-0.226,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,y_pred,False
+sensitivity.positive.LinearRegression.original.y_pred.MAE,0.266399470785558,0.266,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,y_pred,False
+sensitivity.all.HROCH.original.y_pred_raw.R2,0.25731660450074156,0.257,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,y_pred_raw,False
+sensitivity.all.HROCH.original.y_pred_raw.MAE,0.2220299607243981,0.222,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,y_pred_raw,False
+sensitivity.all.HROCH.original.y_pred.R2,0.25731660450074156,0.257,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,y_pred,False
+sensitivity.all.HROCH.original.y_pred.MAE,0.2220299607243981,0.222,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,y_pred,False
+sensitivity.all.HROCH.capped.y_pred_raw.R2,0.31956267481292744,0.320,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,y_pred_raw,False
+sensitivity.all.HROCH.capped.y_pred_raw.MAE,0.2184041991056876,0.218,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,y_pred_raw,False
+sensitivity.all.HROCH.capped.y_pred.R2,0.3195627031490659,0.320,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,y_pred,False
+sensitivity.all.HROCH.capped.y_pred.MAE,0.21840417995942,0.218,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,y_pred,False
+sensitivity.all.DEAP.original.y_pred_raw.R2,-2.63899978734114047E+419,-2.64\times 10^{419},src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,y_pred_raw,False
+sensitivity.all.DEAP.original.y_pred_raw.MAE,1.0898106201613782e+207,1.09\times 10^{207},src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,y_pred_raw,False
+sensitivity.all.DEAP.original.y_pred.R2,0.36505831970629,0.365,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,y_pred,False
+sensitivity.all.DEAP.original.y_pred.MAE,0.2045112902886534,0.205,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,y_pred,False
+sensitivity.all.LinearRegression.original.y_pred_raw.R2,-29541858.799535662,-2.95\times 10^{7},src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,y_pred_raw,False
+sensitivity.all.LinearRegression.original.y_pred_raw.MAE,232.2788660990142,232.279,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,y_pred_raw,False
+sensitivity.all.LinearRegression.original.y_pred.R2,-0.7651718440298845,-0.765,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,R2,y_pred,False
+sensitivity.all.LinearRegression.original.y_pred.MAE,0.333781149003474,0.334,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_primary_fallback.csv,MAE,y_pred,False
+secondary.positive.rows,23052,"23\,052",src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_secondary_finite_only_optimistic.csv,rows,DEAP; pooled; positive; y_pred,False
+secondary.positive.excluded_rows,271,271,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_secondary_finite_only_optimistic.csv,excluded_rows,DEAP; pooled; positive; y_pred,False
+secondary.positive.R2,0.27576427471031395,0.276,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_secondary_finite_only_optimistic.csv,R2,DEAP; pooled; positive; y_pred,False
+secondary.positive.MAE,0.1856399795412847,0.186,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_secondary_finite_only_optimistic.csv,MAE,DEAP; pooled; positive; y_pred,False
+secondary.positive.sMAPE,0.374576008361107,0.375,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_secondary_finite_only_optimistic.csv,sMAPE,DEAP; pooled; positive; y_pred,False
+secondary.all.rows,25555,"25\,555",src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_secondary_finite_only_optimistic.csv,rows,DEAP; pooled; all; y_pred,False
+secondary.all.excluded_rows,281,281,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_secondary_finite_only_optimistic.csv,excluded_rows,DEAP; pooled; all; y_pred,False
+secondary.all.R2,0.37107097570660275,0.371,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_secondary_finite_only_optimistic.csv,R2,DEAP; pooled; all; y_pred,False
+secondary.all.MAE,0.2026906526823772,0.203,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_secondary_finite_only_optimistic.csv,MAE,DEAP; pooled; all; y_pred,False
+secondary.all.sMAPE,0.5588572969571626,0.559,src/outputs/grouped_cv/job2_revision/derived_evaluations/outer_training_mean_fallback_v1/metrics_secondary_finite_only_optimistic.csv,sMAPE,DEAP; pooled; all; y_pred,False
+historical.lodo.HROCH_DE.raw.R2,0.6023572946142802,0.602,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.HROCH_DE.clipped.R2,0.6051348260037688,0.605,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.HROCH_DE.raw.MAE,0.1398833551207602,0.140,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.HROCH_DE.clipped.MAE,0.1377002624249991,0.138,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.HROCH_EGWO.raw.R2,0.6030509240256083,0.603,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.HROCH_EGWO.clipped.R2,0.6058184459768485,0.606,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.HROCH_EGWO.raw.MAE,0.1397081442921315,0.140,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.HROCH_EGWO.clipped.MAE,0.1375246148335852,0.138,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.DEAP_DE.raw.R2,0.7148200408961924,0.715,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.DEAP_DE.clipped.R2,0.7163707964671835,0.716,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.DEAP_DE.raw.MAE,0.1171102436830234,0.117,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.DEAP_DE.clipped.MAE,0.115191618957621,0.115,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.DEAP_EGWO.raw.R2,0.716118771330846,0.716,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.DEAP_EGWO.clipped.R2,0.7215525987915772,0.722,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.DEAP_EGWO.raw.MAE,0.1155053497177084,0.116,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.DEAP_EGWO.clipped.MAE,0.1132946880517739,0.113,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.LinearRegression.raw.R2,-20.703620860484794,-20.704,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.LinearRegression.clipped.R2,-0.01011485103744647,-0.010,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.LinearRegression.raw.MAE,0.4023477324944749,0.402,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.LinearRegression.clipped.MAE,0.2501616547042216,0.250,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.DecisionTreeRegressor.raw.R2,-0.04845343207356834,-0.048,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.DecisionTreeRegressor.clipped.R2,-0.04845343207356834,-0.048,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.DecisionTreeRegressor.raw.MAE,0.2278004131081855,0.228,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.DecisionTreeRegressor.clipped.MAE,0.2278004131081855,0.228,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.RandomForestRegressor.raw.R2,0.412697856397631,0.413,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.RandomForestRegressor.clipped.R2,0.412697856397631,0.413,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.RandomForestRegressor.raw.MAE,0.1721438664728795,0.172,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.RandomForestRegressor.clipped.MAE,0.1721438664728795,0.172,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.GradientBoostingRegressor.raw.R2,0.4032263074792968,0.403,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.GradientBoostingRegressor.clipped.R2,0.4039601292876961,0.404,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.GradientBoostingRegressor.raw.MAE,0.1739167818788367,0.174,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.GradientBoostingRegressor.clipped.MAE,0.173216543561683,0.173,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.MLPRegressor.raw.R2,-0.06453245441544753,-0.065,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.MLPRegressor.clipped.R2,-0.043330048696517576,-0.043,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.MLPRegressor.raw.MAE,0.2485697997126124,0.249,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.MLPRegressor.clipped.MAE,0.2454424026121672,0.245,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.training_mean.raw.R2,-0.01502935374038894,-0.015,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.training_mean.clipped.R2,-0.01502935374038894,-0.015,src/outputs/ranking/revision/results/regression_metrics.csv,R2,historical positive LODO; rescored in Job 5,False
+historical.lodo.training_mean.raw.MAE,0.2525808980296506,0.253,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+historical.lodo.training_mean.clipped.MAE,0.2525808980296506,0.253,src/outputs/ranking/revision/results/regression_metrics.csv,MAE,historical positive LODO; rescored in Job 5,False
+allmcc.rowwise.HROCH_fixed_DE.R2,0.5812716333941461,0.581,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.rowwise.HROCH_fixed_DE.MAE,0.1632402229979409,0.163,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.rowwise.HROCH_fixed_DE.sMAPE,0.4619531626355814,0.462,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.lodo.HROCH_fixed_DE.R2,0.5614665295984567,0.561,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.lodo.HROCH_fixed_DE.MAE,0.1678429468871915,0.168,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.lodo.HROCH_fixed_DE.sMAPE,0.4699275017371784,0.470,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.rowwise.HROCH_fixed_EGWO.R2,0.5813140539598747,0.581,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.rowwise.HROCH_fixed_EGWO.MAE,0.1632366485637116,0.163,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.rowwise.HROCH_fixed_EGWO.sMAPE,0.4619600951823633,0.462,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.lodo.HROCH_fixed_EGWO.R2,0.5607488866550805,0.561,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.lodo.HROCH_fixed_EGWO.MAE,0.1679774562829529,0.168,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.lodo.HROCH_fixed_EGWO.sMAPE,0.4700951350570562,0.470,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.rowwise.DEAP_fixed_DE.R2,0.6755186014359937,0.676,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.rowwise.DEAP_fixed_DE.MAE,0.139593932712945,0.140,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.rowwise.DEAP_fixed_DE.sMAPE,0.4314117210316878,0.431,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.lodo.DEAP_fixed_DE.R2,0.6448131391056877,0.645,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.lodo.DEAP_fixed_DE.MAE,0.1463196504412352,0.146,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.lodo.DEAP_fixed_DE.sMAPE,0.4408349878509604,0.441,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.rowwise.DEAP_fixed_EGWO.R2,0.6567456761017574,0.657,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.rowwise.DEAP_fixed_EGWO.MAE,0.1453771944006948,0.145,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.rowwise.DEAP_fixed_EGWO.sMAPE,0.4397921003289521,0.440,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.lodo.DEAP_fixed_EGWO.R2,0.6348261928588691,0.635,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.lodo.DEAP_fixed_EGWO.MAE,0.1489237385360053,0.149,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.lodo.DEAP_fixed_EGWO.sMAPE,0.4443896178714064,0.444,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.rowwise.HROCH_search.R2,0.5269451897977737,0.527,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.rowwise.HROCH_search.MAE,0.1837530555468576,0.184,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.rowwise.HROCH_search.sMAPE,0.5065049397007659,0.507,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.lodo.HROCH_search.R2,0.5147232426258661,0.515,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.lodo.HROCH_search.MAE,0.1865908120475256,0.187,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.lodo.HROCH_search.sMAPE,0.5112391243637294,0.511,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.rowwise.RandomForestRegressor.R2,0.9161305954779194,0.916,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.rowwise.RandomForestRegressor.MAE,0.0523472939502636,0.052,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.rowwise.RandomForestRegressor.sMAPE,0.3190329782275244,0.319,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.lodo.RandomForestRegressor.R2,0.4448848162135116,0.445,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.lodo.RandomForestRegressor.MAE,0.1974466431628979,0.197,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.lodo.RandomForestRegressor.sMAPE,0.5288229496992265,0.529,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.rowwise.GradientBoostingRegressor.R2,0.896996310489441,0.897,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.rowwise.GradientBoostingRegressor.MAE,0.0693592092212844,0.069,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.rowwise.GradientBoostingRegressor.sMAPE,0.3467433288018346,0.347,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.lodo.GradientBoostingRegressor.R2,0.4481869264283032,0.448,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.lodo.GradientBoostingRegressor.MAE,0.1929464989074291,0.193,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.lodo.GradientBoostingRegressor.sMAPE,0.5308211984089497,0.531,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.rowwise.DecisionTreeRegressor.R2,0.8581948270893339,0.858,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.rowwise.DecisionTreeRegressor.MAE,0.0694464139221814,0.069,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.rowwise.DecisionTreeRegressor.sMAPE,0.304187730968971,0.304,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.lodo.DecisionTreeRegressor.R2,0.0757203665362478,0.076,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.lodo.DecisionTreeRegressor.MAE,0.2506243739140349,0.251,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.lodo.DecisionTreeRegressor.sMAPE,0.6419366226811508,0.642,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.rowwise.MLPRegressor.R2,0.16085676548373,0.161,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.rowwise.MLPRegressor.MAE,0.2523732184278691,0.252,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.rowwise.MLPRegressor.sMAPE,0.5728277244109725,0.573,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.lodo.MLPRegressor.R2,0.0626757211011675,0.063,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.lodo.MLPRegressor.MAE,0.2726619534021189,0.273,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.lodo.MLPRegressor.sMAPE,0.6054412505879255,0.605,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.rowwise.LinearRegression.R2,0.0006295343493192,0.001,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.rowwise.LinearRegression.MAE,0.2909428650394203,0.291,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.rowwise.LinearRegression.sMAPE,0.6088301946527206,0.609,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.lodo.LinearRegression.R2,-0.025402821595349,-0.025,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.lodo.LinearRegression.MAE,0.2924008606771616,0.292,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.lodo.LinearRegression.sMAPE,0.6098367727810188,0.610,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.rowwise.training_mean.R2,-2.163652099929081e-06,-0.000,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.rowwise.training_mean.MAE,0.2911422143097584,0.291,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.rowwise.training_mean.sMAPE,0.6093633056561532,0.609,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+allmcc.lodo.training_mean.R2,-0.0133557901596159,-0.013,src/outputs/mcc_all/job1_revision/results/metrics.csv,R2,pooled; clipped; primary,False
+allmcc.lodo.training_mean.MAE,0.2936620517463836,0.294,src/outputs/mcc_all/job1_revision/results/metrics.csv,MAE,pooled; clipped; primary,False
+allmcc.lodo.training_mean.sMAPE,0.6129652268437538,0.613,src/outputs/mcc_all/job1_revision/results/metrics.csv,sMAPE,pooled; clipped; primary,False
+nonpositive.rowwise.HROCH_fixed_DE.mae,0.3752424643391649,0.375,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.rowwise.HROCH_fixed_DE.lowshare,0.1265060240963855,12.65,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.lodo.HROCH_fixed_DE.mae,0.3811129338046633,0.381,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.lodo.HROCH_fixed_DE.lowshare,0.1138081973736569,11.38,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.rowwise.HROCH_fixed_EGWO.mae,0.3752209776186417,0.375,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.rowwise.HROCH_fixed_EGWO.lowshare,0.1265060240963855,12.65,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.lodo.HROCH_fixed_EGWO.mae,0.3811447655206154,0.381,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.lodo.HROCH_fixed_EGWO.lowshare,0.1134102666136092,11.34,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.rowwise.DEAP_fixed_DE.mae,0.3290430590609468,0.329,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.rowwise.DEAP_fixed_DE.lowshare,0.178714859437751,17.87,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.lodo.DEAP_fixed_DE.mae,0.3395945644588429,0.340,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.lodo.DEAP_fixed_DE.lowshare,0.1742936729009152,17.43,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.rowwise.DEAP_fixed_EGWO.mae,0.3325246665936065,0.333,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.rowwise.DEAP_fixed_EGWO.lowshare,0.180722891566265,18.07,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.lodo.DEAP_fixed_EGWO.mae,0.3391865098459811,0.339,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.lodo.DEAP_fixed_EGWO.lowshare,0.1635495423796259,16.35,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.rowwise.HROCH_search.mae,0.3308127814972089,0.331,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.rowwise.HROCH_search.lowshare,0.1485943775100401,14.86,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.lodo.HROCH_search.mae,0.3294496426550148,0.329,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.lodo.HROCH_search.lowshare,0.1532033426183844,15.32,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.rowwise.RandomForestRegressor.mae,0.0977593325869183,0.098,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.rowwise.RandomForestRegressor.lowshare,0.7650602409638554,76.51,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.lodo.RandomForestRegressor.mae,0.3379805280754335,0.338,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.lodo.RandomForestRegressor.lowshare,0.059291683247115,5.93,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.rowwise.GradientBoostingRegressor.mae,0.1332381616962626,0.133,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.rowwise.GradientBoostingRegressor.lowshare,0.606425702811245,60.64,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.lodo.GradientBoostingRegressor.mae,0.3193138179493462,0.319,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.lodo.GradientBoostingRegressor.lowshare,0.1870274572224433,18.70,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.rowwise.DecisionTreeRegressor.mae,0.1165386984945338,0.117,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.rowwise.DecisionTreeRegressor.lowshare,0.7068273092369478,70.68,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.lodo.DecisionTreeRegressor.mae,0.4131379326300359,0.413,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.lodo.DecisionTreeRegressor.lowshare,0.1719060883406287,17.19,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.rowwise.MLPRegressor.mae,0.5137811386376283,0.514,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.rowwise.MLPRegressor.lowshare,0.0502008032128514,5.02,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.lodo.MLPRegressor.mae,0.5282399008664665,0.528,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.lodo.MLPRegressor.lowshare,0.0696378830083565,6.96,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.rowwise.LinearRegression.mae,0.6055038109210206,0.606,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.rowwise.LinearRegression.lowshare,0.0,0.00,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.lodo.LinearRegression.mae,0.6192789470205153,0.619,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.lodo.LinearRegression.lowshare,0.0,0.00,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.rowwise.training_mean.mae,0.6027442691100314,0.603,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.rowwise.training_mean.lowshare,0.0,0.00,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+nonpositive.lodo.training_mean.mae,0.6067926216274857,0.607,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_MAE,,False
+nonpositive.lodo.training_mean.lowshare,0.0,0.00,src/outputs/mcc_all/job1_revision/results/nonpositive_diagnostics.csv,nonpositive_share_predicted_le_0_1,,True
+run_counts.AdaBoost.runs,1615,"1\,615",src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,runs,,False
+run_counts.AdaBoost.nonpositive_runs,24,24,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_runs,,False
+run_counts.AdaBoost.nonpositive_percent,1.4860681114551084,1.49,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_percent,,False
+run_counts.Bagging.runs,1615,"1\,615",src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,runs,,False
+run_counts.Bagging.nonpositive_runs,16,16,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_runs,,False
+run_counts.Bagging.nonpositive_percent,0.9907120743034056,0.99,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_percent,,False
+run_counts.BernoulliNB.runs,1615,"1\,615",src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,runs,,False
+run_counts.BernoulliNB.nonpositive_runs,358,358,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_runs,,False
+run_counts.BernoulliNB.nonpositive_percent,22.1671826625387,22.17,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_percent,,False
+run_counts.DNN.runs,1611,"1\,611",src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,runs,,False
+run_counts.DNN.nonpositive_runs,285,285,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_runs,,False
+run_counts.DNN.nonpositive_percent,17.690875232774673,17.69,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_percent,,False
+run_counts.DT.runs,1615,"1\,615",src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,runs,,False
+run_counts.DT.nonpositive_runs,23,23,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_runs,,False
+run_counts.DT.nonpositive_percent,1.4241486068111455,1.42,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_percent,,False
+run_counts.ExtraTree.runs,1615,"1\,615",src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,runs,,False
+run_counts.ExtraTree.nonpositive_runs,23,23,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_runs,,False
+run_counts.ExtraTree.nonpositive_percent,1.4241486068111455,1.42,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_percent,,False
+run_counts.ExtraTrees.runs,1615,"1\,615",src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,runs,,False
+run_counts.ExtraTrees.nonpositive_runs,22,22,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_runs,,False
+run_counts.ExtraTrees.nonpositive_percent,1.3622291021671826,1.36,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_percent,,False
+run_counts.GaussianNB.runs,1615,"1\,615",src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,runs,,False
+run_counts.GaussianNB.nonpositive_runs,72,72,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_runs,,False
+run_counts.GaussianNB.nonpositive_percent,4.458204334365325,4.46,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_percent,,False
+run_counts.HistGradientBoosting.runs,1615,"1\,615",src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,runs,,False
+run_counts.HistGradientBoosting.nonpositive_runs,38,38,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_runs,,False
+run_counts.HistGradientBoosting.nonpositive_percent,2.3529411764705883,2.35,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_percent,,False
+run_counts.LR.runs,1615,"1\,615",src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,runs,,False
+run_counts.LR.nonpositive_runs,228,228,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_runs,,False
+run_counts.LR.nonpositive_percent,14.117647058823527,14.12,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_percent,,False
+run_counts.LinearSVC.runs,1615,"1\,615",src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,runs,,False
+run_counts.LinearSVC.nonpositive_runs,218,218,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_runs,,False
+run_counts.LinearSVC.nonpositive_percent,13.4984520123839,13.50,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_percent,,False
+run_counts.MLP.runs,1615,"1\,615",src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,runs,,False
+run_counts.MLP.nonpositive_runs,242,242,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_runs,,False
+run_counts.MLP.nonpositive_percent,14.98452012383901,14.98,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_percent,,False
+run_counts.Perceptron.runs,1615,"1\,615",src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,runs,,False
+run_counts.Perceptron.nonpositive_runs,504,504,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_runs,,False
+run_counts.Perceptron.nonpositive_percent,31.20743034055728,31.21,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_percent,,False
+run_counts.RF.runs,1615,"1\,615",src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,runs,,False
+run_counts.RF.nonpositive_runs,21,21,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_runs,,False
+run_counts.RF.nonpositive_percent,1.3003095975232195,1.30,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_percent,,False
+run_counts.Ridge.runs,1615,"1\,615",src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,runs,,False
+run_counts.Ridge.nonpositive_runs,38,38,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_runs,,False
+run_counts.Ridge.nonpositive_percent,2.3529411764705883,2.35,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_percent,,False
+run_counts.SGD.runs,1615,"1\,615",src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,runs,,False
+run_counts.SGD.nonpositive_runs,401,401,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_runs,,False
+run_counts.SGD.nonpositive_percent,24.8297213622291,24.83,src/outputs/mcc_all/job1_revision/results/failed_runs_by_classifier.csv,nonpositive_percent,,False
+ranking.historical.classifier_mean.regret,0.0388503071410801,0.0389,src/outputs/ranking/revision/results/summary.csv,mean,"historical positive LODO; clipped, all eligible candidates; rescored in Job 5",False
+ranking.historical.DEAP_DE.regret,0.0468508751136785,0.0469,src/outputs/ranking/revision/results/summary.csv,mean,"historical positive LODO; clipped, all eligible candidates; rescored in Job 5",False
+ranking.historical.HROCH_DE.regret,0.0572468247615623,0.0572,src/outputs/ranking/revision/results/summary.csv,mean,"historical positive LODO; clipped, all eligible candidates; rescored in Job 5",False
+ranking.historical.RandomForestRegressor.regret,0.0481728725320349,0.0482,src/outputs/ranking/revision/results/summary.csv,mean,"historical positive LODO; clipped, all eligible candidates; rescored in Job 5",False
+ranking.positive.DEAP.Spearman.mean,0.5245744176536667,0.525,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.DEAP.Kendall.mean,0.4198006605359738,0.420,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.DEAP.top1_regret.mean,0.0648116824716328,0.065,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.DEAP.top1_regret.low,0.0446655941926361,0.045,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.positive.DEAP.top1_regret.high,0.0896391306019423,0.090,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.positive.DEAP.top3_hit.mean,0.5603715170278638,0.560,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.DEAP.finite,1562,"1\,562",src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+ranking.positive.HROCH_original.Spearman.mean,0.4701499650732391,0.470,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.HROCH_original.Kendall.mean,0.3825829186015996,0.383,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.HROCH_original.top1_regret.mean,0.0649896552902522,0.065,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.HROCH_original.top1_regret.low,0.0482415964459963,0.048,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.positive.HROCH_original.top1_regret.high,0.0843783266859298,0.084,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.positive.HROCH_original.top3_hit.mean,0.4693498452012384,0.469,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.HROCH_original.finite,1282,"1\,282",src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+ranking.positive.HROCH_capped.Spearman.mean,0.5022942664566789,0.502,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.HROCH_capped.Kendall.mean,0.4047916639711979,0.405,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.HROCH_capped.top1_regret.mean,0.0542924250907819,0.054,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.HROCH_capped.top1_regret.low,0.0392907015752893,0.039,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.positive.HROCH_capped.top1_regret.high,0.0720657650496264,0.072,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.positive.HROCH_capped.top3_hit.mean,0.5931888544891641,0.593,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.HROCH_capped.finite,1285,"1\,285",src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+ranking.positive.RandomForestRegressor.Spearman.mean,0.5759667928264361,0.576,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.RandomForestRegressor.Kendall.mean,0.4677714596624827,0.468,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.RandomForestRegressor.top1_regret.mean,0.0517446732009486,0.052,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.RandomForestRegressor.top1_regret.low,0.0379175202760105,0.038,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.positive.RandomForestRegressor.top1_regret.high,0.0679219959521733,0.068,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.positive.RandomForestRegressor.top3_hit.mean,0.6873065015479877,0.687,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.RandomForestRegressor.finite,1610,"1\,610",src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+ranking.positive.GradientBoostingRegressor.Spearman.mean,0.5761308817338047,0.576,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.GradientBoostingRegressor.Kendall.mean,0.4689207684129317,0.469,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.GradientBoostingRegressor.top1_regret.mean,0.0540621371827496,0.054,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.GradientBoostingRegressor.top1_regret.low,0.0390244464988566,0.039,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.positive.GradientBoostingRegressor.top1_regret.high,0.0719251135427894,0.072,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.positive.GradientBoostingRegressor.top3_hit.mean,0.6297213622291021,0.630,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.GradientBoostingRegressor.finite,1610,"1\,610",src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+ranking.positive.classifier_mean.Spearman.mean,0.6345849847364483,0.635,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.classifier_mean.Kendall.mean,0.5120626035687713,0.512,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.classifier_mean.top1_regret.mean,0.0388503071410801,0.039,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.classifier_mean.top1_regret.low,0.0257304284935574,0.026,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.positive.classifier_mean.top1_regret.high,0.0550883326186037,0.055,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.positive.classifier_mean.top3_hit.mean,0.7640866873065015,0.764,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.classifier_mean.finite,1610,"1\,610",src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+ranking.positive.training_mean.Spearman.mean,nan,--,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.training_mean.Kendall.mean,nan,--,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.training_mean.top1_regret.mean,0.0879739808568925,0.088,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.training_mean.top1_regret.low,0.0645389197080189,0.065,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.positive.training_mean.top1_regret.high,0.1120900821185331,0.112,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.positive.training_mean.top3_hit.mean,0.3597523219814241,0.360,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.training_mean.finite,0,0,src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+ranking.positive.random_expected.Spearman.mean,0.0,0.000,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.random_expected.Kendall.mean,0.0,0.000,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.random_expected.top1_regret.mean,0.1765610009146928,0.177,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.random_expected.top1_regret.low,0.1516192530423287,0.152,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.positive.random_expected.top1_regret.high,0.2020041355618426,0.202,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.positive.random_expected.top3_hit.mean,0.3840678026823538,0.384,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.random_expected.finite,1610,"1\,610",src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+ranking.positive.oracle.Spearman.mean,1.0,1.000,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.oracle.Kendall.mean,1.0,1.000,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.oracle.top1_regret.mean,0.0,0.000,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.oracle.top1_regret.low,0.0,0.000,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.positive.oracle.top1_regret.high,0.0,0.000,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.positive.oracle.top3_hit.mean,1.0,1.000,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.positive.oracle.finite,1610,"1\,610",src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+ranking.all.DEAP.Spearman.mean,0.5741846198499118,0.574,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.DEAP.Kendall.mean,0.4516053370613767,0.452,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.DEAP.top1_regret.mean,0.0743186502181154,0.074,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.DEAP.top1_regret.low,0.0502228378382291,0.050,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.all.DEAP.top1_regret.high,0.1054416126285674,0.105,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.all.DEAP.top3_hit.mean,0.5510835913312694,0.551,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.DEAP.finite,1586,"1\,586",src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+ranking.all.HROCH_original.Spearman.mean,0.5194027518399691,0.519,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.HROCH_original.Kendall.mean,0.4317454094281858,0.432,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.HROCH_original.top1_regret.mean,0.0938644634265792,0.094,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.HROCH_original.top1_regret.low,0.0631251637157545,0.063,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.all.HROCH_original.top1_regret.high,0.1282990214637932,0.128,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.all.HROCH_original.top3_hit.mean,0.3900928792569659,0.390,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.HROCH_original.finite,1611,"1\,611",src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+ranking.all.HROCH_capped.Spearman.mean,0.5125560249869008,0.513,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.HROCH_capped.Kendall.mean,0.409424176517055,0.409,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.HROCH_capped.top1_regret.mean,0.1107549463156868,0.111,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.HROCH_capped.top1_regret.low,0.0710390986703893,0.071,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.all.HROCH_capped.top1_regret.high,0.1583156405709787,0.158,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.all.HROCH_capped.top3_hit.mean,0.5764705882352941,0.576,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.HROCH_capped.finite,1611,"1\,611",src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+ranking.all.RandomForestRegressor.Spearman.mean,0.6285886212098155,0.629,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.RandomForestRegressor.Kendall.mean,0.5016004433153048,0.502,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.RandomForestRegressor.top1_regret.mean,0.0519469879199118,0.052,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.RandomForestRegressor.top1_regret.low,0.0378306200214666,0.038,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.all.RandomForestRegressor.top1_regret.high,0.0697536356664143,0.070,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.all.RandomForestRegressor.top3_hit.mean,0.6396284829721363,0.640,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.RandomForestRegressor.finite,1611,"1\,611",src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+ranking.all.GradientBoostingRegressor.Spearman.mean,0.618873630836071,0.619,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.GradientBoostingRegressor.Kendall.mean,0.4910832757648373,0.491,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.GradientBoostingRegressor.top1_regret.mean,0.0791615627061466,0.079,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.GradientBoostingRegressor.top1_regret.low,0.0566185765825915,0.057,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.all.GradientBoostingRegressor.top1_regret.high,0.1046309643061939,0.105,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.all.GradientBoostingRegressor.top3_hit.mean,0.5758513931888545,0.576,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.GradientBoostingRegressor.finite,1611,"1\,611",src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+ranking.all.classifier_mean.Spearman.mean,0.6712787443061378,0.671,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.classifier_mean.Kendall.mean,0.5372729923931399,0.537,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.classifier_mean.top1_regret.mean,0.0418503694628303,0.042,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.classifier_mean.top1_regret.low,0.0277189868953895,0.028,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.all.classifier_mean.top1_regret.high,0.0605482968822929,0.061,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.all.classifier_mean.top3_hit.mean,0.7331269349845201,0.733,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.classifier_mean.finite,1611,"1\,611",src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+ranking.all.training_mean.Spearman.mean,nan,--,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.training_mean.Kendall.mean,nan,--,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.training_mean.top1_regret.mean,0.0921285604064099,0.092,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.training_mean.top1_regret.low,0.0682075520616787,0.068,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.all.training_mean.top1_regret.high,0.1172134747983698,0.117,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.all.training_mean.top3_hit.mean,0.3362229102167182,0.336,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.training_mean.finite,0,0,src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+ranking.all.random_expected.Spearman.mean,0.0,0.000,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.random_expected.Kendall.mean,0.0,0.000,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.random_expected.top1_regret.mean,0.2302380819494495,0.230,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.random_expected.top1_regret.low,0.2016453581007184,0.202,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.all.random_expected.top1_regret.high,0.2614165111585202,0.261,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.all.random_expected.top3_hit.mean,0.3500978974585785,0.350,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.random_expected.finite,1611,"1\,611",src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+ranking.all.oracle.Spearman.mean,1.0,1.000,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.oracle.Kendall.mean,1.0,1.000,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.oracle.top1_regret.mean,0.0,0.000,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.oracle.top1_regret.low,0.0,0.000,src/outputs/ranking/revision/results/summary.csv,mean_low,,False
+ranking.all.oracle.top1_regret.high,0.0,0.000,src/outputs/ranking/revision/results/summary.csv,mean_high,,False
+ranking.all.oracle.top3_hit.mean,1.0,1.000,src/outputs/ranking/revision/results/summary.csv,mean,,False
+ranking.all.oracle.finite,1611,"1\,611",src/outputs/ranking/revision/results/summary.csv,finite_tasks,,False
+within.positive.DEAP,0.1962572377722753,0.196,src/outputs/ranking/revision/results/regression_metrics.csv,within_dataset_R2,,False
+within.all.DEAP,0.2316968397771456,0.232,src/outputs/ranking/revision/results/regression_metrics.csv,within_dataset_R2,,False
+within.positive.HROCH_original,0.0671556712408387,0.067,src/outputs/ranking/revision/results/regression_metrics.csv,within_dataset_R2,,False
+within.all.HROCH_original,0.1477296732219292,0.148,src/outputs/ranking/revision/results/regression_metrics.csv,within_dataset_R2,,False
+within.positive.HROCH_capped,0.1236050875330435,0.124,src/outputs/ranking/revision/results/regression_metrics.csv,within_dataset_R2,,False
+within.all.HROCH_capped,0.1726698670358374,0.173,src/outputs/ranking/revision/results/regression_metrics.csv,within_dataset_R2,,False
+within.positive.RandomForestRegressor,0.2829595706473057,0.283,src/outputs/ranking/revision/results/regression_metrics.csv,within_dataset_R2,,False
+within.all.RandomForestRegressor,0.3235353137257832,0.324,src/outputs/ranking/revision/results/regression_metrics.csv,within_dataset_R2,,False
+within.positive.GradientBoostingRegressor,0.3011290736690161,0.301,src/outputs/ranking/revision/results/regression_metrics.csv,within_dataset_R2,,False
+within.all.GradientBoostingRegressor,0.3388213991505221,0.339,src/outputs/ranking/revision/results/regression_metrics.csv,within_dataset_R2,,False
+within.positive.classifier_mean,0.365923048596981,0.366,src/outputs/ranking/revision/results/regression_metrics.csv,within_dataset_R2,,False
+within.all.classifier_mean,0.3875200832511519,0.388,src/outputs/ranking/revision/results/regression_metrics.csv,within_dataset_R2,,False
+classifier.positive.AdaBoost.DEAP,0.1758982973330781,0.176,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.AdaBoost.HROCH_capped,0.1818319248525537,0.182,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.AdaBoost.RandomForestRegressor,0.1590104448852702,0.159,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.AdaBoost.DEAP,0.1643466260195054,0.164,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.AdaBoost.HROCH_capped,0.2117914636290328,0.212,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.AdaBoost.RandomForestRegressor,0.1738271067982343,0.174,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.Bagging.DEAP,0.1719655185622791,0.172,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.Bagging.HROCH_capped,0.16432418962034,0.164,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.Bagging.RandomForestRegressor,0.1779690913548964,0.178,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.Bagging.DEAP,0.1857298511929592,0.186,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.Bagging.HROCH_capped,0.1695789144239343,0.170,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.Bagging.RandomForestRegressor,0.1863675695049064,0.186,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.BernoulliNB.DEAP,0.255119243642784,0.255,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.BernoulliNB.HROCH_capped,0.2221638079901154,0.222,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.BernoulliNB.RandomForestRegressor,0.1984259411598613,0.198,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.BernoulliNB.DEAP,0.2614351135107166,0.261,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.BernoulliNB.HROCH_capped,0.2412000193818171,0.241,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.BernoulliNB.RandomForestRegressor,0.2345920463729878,0.235,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.DNN.DEAP,0.2013106662670419,0.201,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.DNN.HROCH_capped,0.2068494199839609,0.207,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.DNN.RandomForestRegressor,0.2027091813005592,0.203,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.DNN.DEAP,0.2430547043404191,0.243,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.DNN.HROCH_capped,0.291638080063183,0.292,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.DNN.RandomForestRegressor,0.2679343800766902,0.268,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.DT.DEAP,0.1736306431731902,0.174,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.DT.HROCH_capped,0.1669042857681609,0.167,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.DT.RandomForestRegressor,0.1805875638634042,0.181,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.DT.DEAP,0.1929873757837728,0.193,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.DT.HROCH_capped,0.1798863106130745,0.180,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.DT.RandomForestRegressor,0.190611601054032,0.191,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.ExtraTree.DEAP,0.1702925097535653,0.170,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.ExtraTree.HROCH_capped,0.1586900559585446,0.159,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.ExtraTree.RandomForestRegressor,0.177509452829007,0.178,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.ExtraTree.DEAP,0.1861195555086718,0.186,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.ExtraTree.HROCH_capped,0.1718306791642383,0.172,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.ExtraTree.RandomForestRegressor,0.1850819503212635,0.185,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.ExtraTrees.DEAP,0.1645247177901431,0.165,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.ExtraTrees.HROCH_capped,0.1573498259005423,0.157,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.ExtraTrees.RandomForestRegressor,0.1711233506172627,0.171,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.ExtraTrees.DEAP,0.1786410277552641,0.179,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.ExtraTrees.HROCH_capped,0.1633927618864727,0.163,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.ExtraTrees.RandomForestRegressor,0.1826294433885204,0.183,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.GaussianNB.DEAP,0.1683066382489823,0.168,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.GaussianNB.HROCH_capped,0.1555532853159515,0.156,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.GaussianNB.RandomForestRegressor,0.1587451277915769,0.159,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.GaussianNB.DEAP,0.1700868158416955,0.170,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.GaussianNB.HROCH_capped,0.188710592360854,0.189,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.GaussianNB.RandomForestRegressor,0.1797321399431212,0.180,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.HistGradientBoosting.DEAP,0.1742069109514753,0.174,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.HistGradientBoosting.HROCH_capped,0.1669375597448572,0.167,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.HistGradientBoosting.RandomForestRegressor,0.1756338892115211,0.176,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.HistGradientBoosting.DEAP,0.1875425052838203,0.188,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.HistGradientBoosting.HROCH_capped,0.1698533426120752,0.170,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.HistGradientBoosting.RandomForestRegressor,0.192205550174497,0.192,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.LR.DEAP,0.2333261001985588,0.233,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.LR.HROCH_capped,0.2425749998566118,0.243,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.LR.RandomForestRegressor,0.2148668617769266,0.215,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.LR.DEAP,0.2104826433015004,0.210,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.LR.HROCH_capped,0.2715686618253795,0.272,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.LR.RandomForestRegressor,0.2469272707293333,0.247,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.LinearSVC.DEAP,0.1587676387024658,0.159,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.LinearSVC.HROCH_capped,0.1525653359536225,0.153,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.LinearSVC.RandomForestRegressor,0.163796693654972,0.164,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.LinearSVC.DEAP,0.2346398675019738,0.235,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.LinearSVC.HROCH_capped,0.2239182141737266,0.224,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.LinearSVC.RandomForestRegressor,0.2162569548597034,0.216,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.MLP.DEAP,0.1929112198221218,0.193,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.MLP.HROCH_capped,0.1921086350213984,0.192,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.MLP.RandomForestRegressor,0.2030893506042597,0.203,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.MLP.DEAP,0.2386749960611861,0.239,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.MLP.HROCH_capped,0.2610356885516669,0.261,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.MLP.RandomForestRegressor,0.2560067157588607,0.256,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.Perceptron.DEAP,0.2365324719053702,0.237,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.Perceptron.HROCH_capped,0.2622876667978408,0.262,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.Perceptron.RandomForestRegressor,0.229676263925308,0.230,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.Perceptron.DEAP,0.2301785992959367,0.230,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.Perceptron.HROCH_capped,0.3018227062893274,0.302,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.Perceptron.RandomForestRegressor,0.246983895871395,0.247,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.RF.DEAP,0.1635624456212468,0.164,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.RF.HROCH_capped,0.1569214833365861,0.157,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.RF.RandomForestRegressor,0.170106803023001,0.170,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.RF.DEAP,0.1775281366389465,0.178,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.RF.HROCH_capped,0.1616171970695669,0.162,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.RF.RandomForestRegressor,0.181789313707482,0.182,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.Ridge.DEAP,0.1494212199003002,0.149,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.Ridge.HROCH_capped,0.1361295889323426,0.136,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.Ridge.RandomForestRegressor,0.137325291873384,0.137,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.Ridge.DEAP,0.1595870294649267,0.160,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.Ridge.HROCH_capped,0.1904470289335344,0.190,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.Ridge.RandomForestRegressor,0.1515662640991701,0.152,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.SGD.DEAP,0.234825883647912,0.235,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.SGD.HROCH_capped,0.2578814826755704,0.258,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.positive.SGD.RandomForestRegressor,0.2396267485722033,0.240,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.SGD.DEAP,0.2512412606813735,0.251,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.SGD.HROCH_capped,0.296356602645539,0.296,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+classifier.all.SGD.RandomForestRegressor,0.2558869058520564,0.256,src/outputs/ranking/revision/results/per_classifier_mae.csv,MAE,,False
+noise.R2.mean,0.9567200075077184,0.957,src/outputs/ranking/revision/results/noise_ceiling.csv,mean,,False
+noise.R2.low,0.9467444283920842,0.947,src/outputs/ranking/revision/results/noise_ceiling.csv,low,,False
+noise.R2.high,0.9654395398478628,0.965,src/outputs/ranking/revision/results/noise_ceiling.csv,high,,False
+noise.Spearman.mean,0.9797403244040775,0.980,src/outputs/ranking/revision/results/noise_ceiling.csv,mean,,False
+noise.Spearman.low,0.9756402739865624,0.976,src/outputs/ranking/revision/results/noise_ceiling.csv,low,,False
+noise.Spearman.high,0.983459835367486,0.983,src/outputs/ranking/revision/results/noise_ceiling.csv,high,,False
+noise.within_dataset_Spearman.mean,0.8673567025182345,0.867,src/outputs/ranking/revision/results/noise_ceiling.csv,mean,,False
+noise.within_dataset_Spearman.low,0.8359611514844679,0.836,src/outputs/ranking/revision/results/noise_ceiling.csv,low,,False
+noise.within_dataset_Spearman.high,0.9025761058701736,0.903,src/outputs/ranking/revision/results/noise_ceiling.csv,high,,False
+noise.simulated_outside_MCC_bounds.mean,0.0093828125,0.009,src/outputs/ranking/revision/results/noise_ceiling.csv,mean,,False
+noise.simulated_outside_MCC_bounds.low,0.0029296875,0.003,src/outputs/ranking/revision/results/noise_ceiling.csv,low,,False
+noise.simulated_outside_MCC_bounds.high,0.017578125,0.018,src/outputs/ranking/revision/results/noise_ceiling.csv,high,,False
+importance.all.Model Type,0.018464278777780736,0.0185,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.Prediction Complexity,0.01907063191197997,0.0191,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.Processing Units Number,0.007315006788834549,0.0073,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.Regularization,0.008597767079977904,0.0086,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.Representational Capacity,0.0025608018700727982,0.0026,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.Robust to Outliers,0.01612704889635912,0.0161,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.Training Complexity,0.00807497818732453,0.0081,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.class_ent,0.00793911141024108,0.0079,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.eq_num_attr,0.042242159556126965,0.0422,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.gravity,0.00721489462421301,0.0072,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.inst_to_attr,0.0029121929191784374,0.0029,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.nr_attr,0.002029899472547759,0.0020,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.nr_bin,-0.0009088927356430593,-0.0009,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.nr_class,0.0023698443324950847,0.0024,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.nr_cor_attr,-0.0018854753894540501,-0.0019,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.nr_inst,0.005629837621124762,0.0056,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.nr_norm,0.0008189620016465166,0.0008,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.nr_outliers,0.0012398830918505647,0.0012,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.all.ns_ratio,0.02709829788407382,0.0271,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.Model Type,0.012198781782593865,0.0122,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.Prediction Complexity,0.02578087966821828,0.0258,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.Processing Units Number,0.0034612059956046744,0.0035,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.Regularization,0.0023551320014234475,0.0024,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.Representational Capacity,0.009297063443325594,0.0093,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.Robust to Outliers,0.015117228796074562,0.0151,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.Training Complexity,0.005158679155792228,0.0052,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.class_ent,-0.0006923394283565973,-0.0007,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.eq_num_attr,0.07927010263027309,0.0793,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.gravity,0.00395205778411997,0.0040,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.inst_to_attr,-0.003043790606445321,-0.0030,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.nr_attr,0.00437288341749692,0.0044,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.nr_bin,0.01104880330250075,0.0110,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.nr_class,0.00570969909114882,0.0057,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.nr_cor_attr,-0.0002487354721002529,-0.0002,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.nr_inst,0.0013488327392709122,0.0013,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.nr_norm,0.000555179175474306,0.0006,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.nr_outliers,0.0037352546796573538,0.0037,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+importance.positive.ns_ratio,0.004395426299571884,0.0044,src/outputs/ranking/revision/results/deap_permutation_importance.csv,MAE_increase,mean over five folds and ten permutations,False
+codes.positive.HROCH_fixed_DE.original,0.5871884011644664,0.587,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,,False
+codes.positive.HROCH_fixed_DE.Model Type.min,0.5033941725131699,0.503,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.positive.HROCH_fixed_DE.Model Type.max,0.6108826244714846,0.611,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.positive.HROCH_fixed_DE.Regularization.min,0.5871884011644664,0.587,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.positive.HROCH_fixed_DE.Regularization.max,0.5871884011644664,0.587,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.positive.HROCH_fixed_DE.Prediction Complexity.min,0.2029383713292513,0.203,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.positive.HROCH_fixed_DE.Prediction Complexity.max,0.5871884011644664,0.587,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.positive.HROCH_fixed_EGWO.original,0.5871884011644664,0.587,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,,False
+codes.positive.HROCH_fixed_EGWO.Model Type.min,0.5047583466610769,0.505,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.positive.HROCH_fixed_EGWO.Model Type.max,0.610807240698388,0.611,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.positive.HROCH_fixed_EGWO.Regularization.min,0.5871884011644664,0.587,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.positive.HROCH_fixed_EGWO.Regularization.max,0.5871884011644664,0.587,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.positive.HROCH_fixed_EGWO.Prediction Complexity.min,0.19741788250181,0.197,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.positive.HROCH_fixed_EGWO.Prediction Complexity.max,0.5871884011644664,0.587,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.positive.RandomForestRegressor.original,0.925700212868031,0.926,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,,False
+codes.positive.RandomForestRegressor.Model Type.min,0.9245686846517804,0.925,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.positive.RandomForestRegressor.Model Type.max,0.9268249211109216,0.927,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.positive.RandomForestRegressor.Regularization.min,0.9238582569055408,0.924,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.positive.RandomForestRegressor.Regularization.max,0.9268183378344096,0.927,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.positive.RandomForestRegressor.Prediction Complexity.min,0.9256512210200792,0.926,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.positive.RandomForestRegressor.Prediction Complexity.max,0.925700212868031,0.926,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.positive.GradientBoostingRegressor.original,0.9038909243607904,0.904,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,,False
+codes.positive.GradientBoostingRegressor.Model Type.min,0.9038909243607904,0.904,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.positive.GradientBoostingRegressor.Model Type.max,0.9112852627930108,0.911,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.positive.GradientBoostingRegressor.Regularization.min,0.9046661977036424,0.905,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.positive.GradientBoostingRegressor.Regularization.max,0.914984503555308,0.915,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.positive.GradientBoostingRegressor.Prediction Complexity.min,0.9038909243607904,0.904,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.positive.GradientBoostingRegressor.Prediction Complexity.max,0.9064273571307636,0.906,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.all.HROCH_fixed_DE.original,0.5812716333941461,0.581,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,,False
+codes.all.HROCH_fixed_DE.Model Type.min,0.5331196481871825,0.533,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.all.HROCH_fixed_DE.Model Type.max,0.6025017228914974,0.603,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.all.HROCH_fixed_DE.Regularization.min,0.5812716333941461,0.581,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.all.HROCH_fixed_DE.Regularization.max,0.5812716333941461,0.581,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.all.HROCH_fixed_DE.Prediction Complexity.min,0.2224764719739783,0.222,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.all.HROCH_fixed_DE.Prediction Complexity.max,0.5812716333941461,0.581,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.all.HROCH_fixed_EGWO.original,0.5813140539598747,0.581,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,,False
+codes.all.HROCH_fixed_EGWO.Model Type.min,0.5334957044111963,0.533,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.all.HROCH_fixed_EGWO.Model Type.max,0.6024749428071522,0.602,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.all.HROCH_fixed_EGWO.Regularization.min,0.5813140539598747,0.581,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.all.HROCH_fixed_EGWO.Regularization.max,0.5813140539598747,0.581,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.all.HROCH_fixed_EGWO.Prediction Complexity.min,0.2127881567493652,0.213,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.all.HROCH_fixed_EGWO.Prediction Complexity.max,0.5813140539598747,0.581,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.all.RandomForestRegressor.original,0.9161305954779194,0.916,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,,False
+codes.all.RandomForestRegressor.Model Type.min,0.9146326987947798,0.915,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.all.RandomForestRegressor.Model Type.max,0.9166578169576836,0.917,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.all.RandomForestRegressor.Regularization.min,0.9145566742432688,0.915,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.all.RandomForestRegressor.Regularization.max,0.9163688211193346,0.916,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.all.RandomForestRegressor.Prediction Complexity.min,0.9156198857449462,0.916,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.all.RandomForestRegressor.Prediction Complexity.max,0.9161305954779194,0.916,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.all.GradientBoostingRegressor.original,0.896996310489441,0.897,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,,False
+codes.all.GradientBoostingRegressor.Model Type.min,0.8961602559070707,0.896,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.all.GradientBoostingRegressor.Model Type.max,0.9009670039820392,0.901,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.all.GradientBoostingRegressor.Regularization.min,0.895444391410628,0.895,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.all.GradientBoostingRegressor.Regularization.max,0.9034994290608428,0.903,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+codes.all.GradientBoostingRegressor.Prediction Complexity.min,0.8967893633464372,0.897,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,minimum over mappings,False
+codes.all.GradientBoostingRegressor.Prediction Complexity.max,0.896996310489441,0.897,src/outputs/codes/descriptor_robustness_revision/results/permutations.csv,R2,maximum over mappings,False
+ablation.onehot.csv.positive.GradientBoostingRegressor.original.R2,0.9038909243607904,0.904,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.positive.GradientBoostingRegressor.original.MAE,0.0585516528215708,0.059,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.positive.RandomForestRegressor.original.R2,0.925700212868031,0.926,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.positive.RandomForestRegressor.original.MAE,0.0455845656474605,0.046,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.positive.GradientBoostingRegressor.onehot_model_type.R2,0.9099698066843308,0.910,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.positive.GradientBoostingRegressor.onehot_model_type.MAE,0.0567203401631223,0.057,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.positive.RandomForestRegressor.onehot_model_type.R2,0.9256431605716864,0.926,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.positive.RandomForestRegressor.onehot_model_type.MAE,0.0455029022565842,0.046,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.positive.GradientBoostingRegressor.onehot_regularization.R2,0.9142540975468624,0.914,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.positive.GradientBoostingRegressor.onehot_regularization.MAE,0.0551195811915955,0.055,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.positive.RandomForestRegressor.onehot_regularization.R2,0.924647861997318,0.925,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.positive.RandomForestRegressor.onehot_regularization.MAE,0.0455320781824849,0.046,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.positive.GradientBoostingRegressor.onehot_inference_complexity.R2,0.9065091997995102,0.907,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.positive.GradientBoostingRegressor.onehot_inference_complexity.MAE,0.0576362271494376,0.058,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.positive.RandomForestRegressor.onehot_inference_complexity.R2,0.9260540038470754,0.926,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.positive.RandomForestRegressor.onehot_inference_complexity.MAE,0.0453217408007022,0.045,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.positive.GradientBoostingRegressor.onehot_all_codes.R2,0.9142282587370278,0.914,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.positive.GradientBoostingRegressor.onehot_all_codes.MAE,0.0551327300841884,0.055,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.positive.RandomForestRegressor.onehot_all_codes.R2,0.923714878393096,0.924,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.positive.RandomForestRegressor.onehot_all_codes.MAE,0.0457574365911587,0.046,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.all.GradientBoostingRegressor.original.R2,0.896996310489441,0.897,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.all.GradientBoostingRegressor.original.MAE,0.0693592092212844,0.069,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.all.RandomForestRegressor.original.R2,0.9161305954779194,0.916,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.all.RandomForestRegressor.original.MAE,0.0523472939502636,0.052,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.all.GradientBoostingRegressor.onehot_model_type.R2,0.8988583887850979,0.899,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.all.GradientBoostingRegressor.onehot_model_type.MAE,0.0689957781702307,0.069,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.all.RandomForestRegressor.onehot_model_type.R2,0.9157409810535624,0.916,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.all.RandomForestRegressor.onehot_model_type.MAE,0.052590347357876,0.053,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.all.GradientBoostingRegressor.onehot_regularization.R2,0.9028591113006756,0.903,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.all.GradientBoostingRegressor.onehot_regularization.MAE,0.06680716127023,0.067,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.all.RandomForestRegressor.onehot_regularization.R2,0.9170658050837568,0.917,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.all.RandomForestRegressor.onehot_regularization.MAE,0.0519271326930244,0.052,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.all.GradientBoostingRegressor.onehot_inference_complexity.R2,0.8962306968261504,0.896,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.all.GradientBoostingRegressor.onehot_inference_complexity.MAE,0.0694267404776338,0.069,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.all.RandomForestRegressor.onehot_inference_complexity.R2,0.9158083036222416,0.916,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.all.RandomForestRegressor.onehot_inference_complexity.MAE,0.0522124649105592,0.052,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.all.GradientBoostingRegressor.onehot_all_codes.R2,0.9030600333626514,0.903,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.all.GradientBoostingRegressor.onehot_all_codes.MAE,0.0670373539868661,0.067,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.onehot.csv.all.RandomForestRegressor.onehot_all_codes.R2,0.9157838628891536,0.916,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,R2,,False
+ablation.onehot.csv.all.RandomForestRegressor.onehot_all_codes.MAE,0.0526873001390106,0.053,src/outputs/codes/descriptor_robustness_revision/results/onehot.csv,MAE,,False
+ablation.term_split.csv.positive.HROCH_fixed_DE.original.R2,0.5871884011644664,0.587,src/outputs/codes/descriptor_robustness_revision/results/term_split.csv,R2,,False
+ablation.term_split.csv.positive.HROCH_fixed_DE.original.MAE,0.1395260987772425,0.140,src/outputs/codes/descriptor_robustness_revision/results/term_split.csv,MAE,,False
+ablation.term_split.csv.positive.HROCH_fixed_EGWO.original.R2,0.5871884011644664,0.587,src/outputs/codes/descriptor_robustness_revision/results/term_split.csv,R2,,False
+ablation.term_split.csv.positive.HROCH_fixed_EGWO.original.MAE,0.1395260987772425,0.140,src/outputs/codes/descriptor_robustness_revision/results/term_split.csv,MAE,,False
+ablation.term_split.csv.positive.HROCH_fixed_DE.term_split.R2,0.5891047864546515,0.589,src/outputs/codes/descriptor_robustness_revision/results/term_split.csv,R2,,False
+ablation.term_split.csv.positive.HROCH_fixed_DE.term_split.MAE,0.1385862362481153,0.139,src/outputs/codes/descriptor_robustness_revision/results/term_split.csv,MAE,,False
+ablation.term_split.csv.positive.HROCH_fixed_EGWO.term_split.R2,0.5890072865823373,0.589,src/outputs/codes/descriptor_robustness_revision/results/term_split.csv,R2,,False
+ablation.term_split.csv.positive.HROCH_fixed_EGWO.term_split.MAE,0.1384157527747667,0.138,src/outputs/codes/descriptor_robustness_revision/results/term_split.csv,MAE,,False
+ablation.term_split.csv.all.HROCH_fixed_DE.original.R2,0.5812716333941461,0.581,src/outputs/codes/descriptor_robustness_revision/results/term_split.csv,R2,,False
+ablation.term_split.csv.all.HROCH_fixed_DE.original.MAE,0.1632402229979409,0.163,src/outputs/codes/descriptor_robustness_revision/results/term_split.csv,MAE,,False
+ablation.term_split.csv.all.HROCH_fixed_EGWO.original.R2,0.5813140539598747,0.581,src/outputs/codes/descriptor_robustness_revision/results/term_split.csv,R2,,False
+ablation.term_split.csv.all.HROCH_fixed_EGWO.original.MAE,0.1632366485637116,0.163,src/outputs/codes/descriptor_robustness_revision/results/term_split.csv,MAE,,False
+ablation.term_split.csv.all.HROCH_fixed_DE.term_split.R2,0.5838412235905578,0.584,src/outputs/codes/descriptor_robustness_revision/results/term_split.csv,R2,,False
+ablation.term_split.csv.all.HROCH_fixed_DE.term_split.MAE,0.1627928705121405,0.163,src/outputs/codes/descriptor_robustness_revision/results/term_split.csv,MAE,,False
+ablation.term_split.csv.all.HROCH_fixed_EGWO.term_split.R2,0.5837985060842851,0.584,src/outputs/codes/descriptor_robustness_revision/results/term_split.csv,R2,,False
+ablation.term_split.csv.all.HROCH_fixed_EGWO.term_split.MAE,0.163049831906402,0.163,src/outputs/codes/descriptor_robustness_revision/results/term_split.csv,MAE,,False
+ablation.proc_units.csv.positive.GradientBoostingRegressor.original.R2,0.9038909243607904,0.904,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,R2,,False
+ablation.proc_units.csv.positive.GradientBoostingRegressor.original.MAE,0.0585516528215708,0.059,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,MAE,,False
+ablation.proc_units.csv.positive.HROCH_fixed_DE.original.R2,0.5871884011644664,0.587,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,R2,,False
+ablation.proc_units.csv.positive.HROCH_fixed_DE.original.MAE,0.1395260987772425,0.140,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,MAE,,False
+ablation.proc_units.csv.positive.HROCH_fixed_EGWO.original.R2,0.5871884011644664,0.587,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,R2,,False
+ablation.proc_units.csv.positive.HROCH_fixed_EGWO.original.MAE,0.1395260987772425,0.140,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,MAE,,False
+ablation.proc_units.csv.positive.RandomForestRegressor.original.R2,0.925700212868031,0.926,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,R2,,False
+ablation.proc_units.csv.positive.RandomForestRegressor.original.MAE,0.0455845656474605,0.046,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,MAE,,False
+ablation.proc_units.csv.positive.GradientBoostingRegressor.proc_units_capped.R2,0.9084339357270438,0.908,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,R2,,False
+ablation.proc_units.csv.positive.GradientBoostingRegressor.proc_units_capped.MAE,0.0569199205005457,0.057,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,MAE,,False
+ablation.proc_units.csv.positive.HROCH_fixed_DE.proc_units_capped.R2,0.5871884011644664,0.587,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,R2,,False
+ablation.proc_units.csv.positive.HROCH_fixed_DE.proc_units_capped.MAE,0.1395260987772425,0.140,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,MAE,,False
+ablation.proc_units.csv.positive.HROCH_fixed_EGWO.proc_units_capped.R2,0.5871884011644664,0.587,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,R2,,False
+ablation.proc_units.csv.positive.HROCH_fixed_EGWO.proc_units_capped.MAE,0.1395260987772425,0.140,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,MAE,,False
+ablation.proc_units.csv.positive.RandomForestRegressor.proc_units_capped.R2,0.9250534770158932,0.925,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,R2,,False
+ablation.proc_units.csv.positive.RandomForestRegressor.proc_units_capped.MAE,0.0458560661327905,0.046,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,MAE,,False
+ablation.proc_units.csv.all.GradientBoostingRegressor.original.R2,0.896996310489441,0.897,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,R2,,False
+ablation.proc_units.csv.all.GradientBoostingRegressor.original.MAE,0.0693592092212844,0.069,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,MAE,,False
+ablation.proc_units.csv.all.HROCH_fixed_DE.original.R2,0.5812716333941461,0.581,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,R2,,False
+ablation.proc_units.csv.all.HROCH_fixed_DE.original.MAE,0.1632402229979409,0.163,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,MAE,,False
+ablation.proc_units.csv.all.HROCH_fixed_EGWO.original.R2,0.5813140539598747,0.581,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,R2,,False
+ablation.proc_units.csv.all.HROCH_fixed_EGWO.original.MAE,0.1632366485637116,0.163,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,MAE,,False
+ablation.proc_units.csv.all.RandomForestRegressor.original.R2,0.9161305954779194,0.916,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,R2,,False
+ablation.proc_units.csv.all.RandomForestRegressor.original.MAE,0.0523472939502636,0.052,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,MAE,,False
+ablation.proc_units.csv.all.GradientBoostingRegressor.proc_units_capped.R2,0.8994960140288174,0.899,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,R2,,False
+ablation.proc_units.csv.all.GradientBoostingRegressor.proc_units_capped.MAE,0.0692068431447927,0.069,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,MAE,,False
+ablation.proc_units.csv.all.HROCH_fixed_DE.proc_units_capped.R2,0.5812716333941461,0.581,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,R2,,False
+ablation.proc_units.csv.all.HROCH_fixed_DE.proc_units_capped.MAE,0.1632402229979409,0.163,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,MAE,,False
+ablation.proc_units.csv.all.HROCH_fixed_EGWO.proc_units_capped.R2,0.5813140539598747,0.581,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,R2,,False
+ablation.proc_units.csv.all.HROCH_fixed_EGWO.proc_units_capped.MAE,0.1632366485637116,0.163,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,MAE,,False
+ablation.proc_units.csv.all.RandomForestRegressor.proc_units_capped.R2,0.9165782325782136,0.917,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,R2,,False
+ablation.proc_units.csv.all.RandomForestRegressor.proc_units_capped.MAE,0.0524165731715285,0.052,src/outputs/codes/descriptor_robustness_revision/results/proc_units.csv,MAE,,False
+leakage.dataset.Body performance.mean_absolute_change,0.0,0.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_absolute_change,,False
+leakage.dataset.Body performance.mean_change,0.0,0.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_change,,False
+leakage.dataset.Body performance.Pearson,1.0,1.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Pearson,,False
+leakage.dataset.Body performance.Spearman,1.0,1.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Spearman,,False
+leakage.dataset.DeepSlice.mean_absolute_change,0.0,0.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_absolute_change,,False
+leakage.dataset.DeepSlice.mean_change,0.0,0.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_change,,False
+leakage.dataset.DeepSlice.Pearson,1.0,1.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Pearson,,False
+leakage.dataset.DeepSlice.Spearman,0.9999999999999998,1.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Spearman,,False
+leakage.dataset.Heart Failure Prediction.mean_absolute_change,0.0,0.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_absolute_change,,False
+leakage.dataset.Heart Failure Prediction.mean_change,0.0,0.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_change,,False
+leakage.dataset.Heart Failure Prediction.Pearson,0.9999999999999998,1.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Pearson,,False
+leakage.dataset.Heart Failure Prediction.Spearman,1.0,1.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Spearman,,False
+leakage.dataset.IoT-APD.mean_absolute_change,0.0,0.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_absolute_change,,False
+leakage.dataset.IoT-APD.mean_change,0.0,0.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_change,,False
+leakage.dataset.IoT-APD.Pearson,1.0,1.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Pearson,,False
+leakage.dataset.IoT-APD.Spearman,1.0,1.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Spearman,,False
+leakage.dataset.NSR.mean_absolute_change,0.0,0.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_absolute_change,,False
+leakage.dataset.NSR.mean_change,0.0,0.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_change,,False
+leakage.dataset.NSR.Pearson,1.0,1.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Pearson,,False
+leakage.dataset.NSR.Spearman,1.0,1.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Spearman,,False
+leakage.dataset.Predict Students Dropout and Academic Success.mean_absolute_change,0.0,0.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_absolute_change,,False
+leakage.dataset.Predict Students Dropout and Academic Success.mean_change,0.0,0.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_change,,False
+leakage.dataset.Predict Students Dropout and Academic Success.Pearson,1.0,1.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Pearson,,False
+leakage.dataset.Predict Students Dropout and Academic Success.Spearman,1.0,1.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Spearman,,False
+leakage.dataset.QoS-QoE.mean_absolute_change,0.0,0.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_absolute_change,,False
+leakage.dataset.QoS-QoE.mean_change,0.0,0.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_change,,False
+leakage.dataset.QoS-QoE.Pearson,1.0,1.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Pearson,,False
+leakage.dataset.QoS-QoE.Spearman,1.0,1.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Spearman,,False
+leakage.dataset.Students Performance Dataset.mean_absolute_change,0.0,0.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_absolute_change,,False
+leakage.dataset.Students Performance Dataset.mean_change,0.0,0.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_change,,False
+leakage.dataset.Students Performance Dataset.Pearson,1.0,1.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Pearson,,False
+leakage.dataset.Students Performance Dataset.Spearman,1.0,1.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Spearman,,False
+leakage.dataset.UNAC.mean_absolute_change,0.0124551029779651,0.0125,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_absolute_change,,False
+leakage.dataset.UNAC.mean_change,0.0019686766263735,0.0020,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_change,,False
+leakage.dataset.UNAC.Pearson,0.9848540795449998,0.9849,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Pearson,,False
+leakage.dataset.UNAC.Spearman,0.9855907947757916,0.9856,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Spearman,,False
+leakage.dataset.World Air Quality Index by City and Coordinates.mean_absolute_change,0.0392301733644179,0.0392,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_absolute_change,,False
+leakage.dataset.World Air Quality Index by City and Coordinates.mean_change,-0.0237726728285123,-0.0238,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_change,,False
+leakage.dataset.World Air Quality Index by City and Coordinates.Pearson,0.9571972501601628,0.9572,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Pearson,,False
+leakage.dataset.World Air Quality Index by City and Coordinates.Spearman,0.9865147559747612,0.9865,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Spearman,,False
+leakage.pooled.mcc_archived.mean_absolute_change,0.0138517678041659,0.0139,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_absolute_change,,False
+leakage.pooled.mcc_archived.mean_change,-0.004803998132057,-0.0048,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_change,,False
+leakage.pooled.mcc_archived.Pearson,0.9889233771942184,0.9889,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Pearson,,False
+leakage.pooled.mcc_archived.Spearman,0.989455470766298,0.9895,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Spearman,,False
+leakage.pooled.mcc_archived.share_sign_changed,0.00275,0.0028,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,share_sign_changed,,False
+leakage.pooled.mcc_full_replay.mean_absolute_change,0.0051685276342383,0.0052,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_absolute_change,,False
+leakage.pooled.mcc_full_replay.mean_change,-0.0021803996202138,-0.0022,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,mean_change,,False
+leakage.pooled.mcc_full_replay.Pearson,0.9958645097811448,0.9959,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Pearson,,False
+leakage.pooled.mcc_full_replay.Spearman,0.9967398076006508,0.9967,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,Spearman,,False
+leakage.pooled.mcc_full_replay.share_sign_changed,0.0,0.0000,src/outputs/leakage/train_only_revision/results/preprocessing_summary.csv,share_sign_changed,,False
+frozen.HROCH.archived_full.y_true_archived.R2,0.6810655038413402,0.681,src/outputs/leakage/train_only_revision/results/frozen_predictor_metrics.csv,R2,,False
+frozen.HROCH.train_only.y_true_archived.R2,0.6786300813059936,0.679,src/outputs/leakage/train_only_revision/results/frozen_predictor_metrics.csv,R2,,False
+frozen.HROCH.archived_full.y_true.R2,0.6807552697411317,0.681,src/outputs/leakage/train_only_revision/results/frozen_predictor_metrics.csv,R2,,False
+frozen.HROCH.train_only.y_true.R2,0.6790151822700332,0.679,src/outputs/leakage/train_only_revision/results/frozen_predictor_metrics.csv,R2,,False
+frozen.HROCH.train_only_real_nodes.y_true.R2,0.6790151822700332,0.679,src/outputs/leakage/train_only_revision/results/frozen_predictor_metrics.csv,R2,,False
+frozen.DEAP.archived_full.y_true_archived.R2,0.7700219324106712,0.770,src/outputs/leakage/train_only_revision/results/frozen_predictor_metrics.csv,R2,,False
+frozen.DEAP.train_only.y_true_archived.R2,0.7683366015600055,0.768,src/outputs/leakage/train_only_revision/results/frozen_predictor_metrics.csv,R2,,False
+frozen.DEAP.archived_full.y_true.R2,0.7619277900061903,0.762,src/outputs/leakage/train_only_revision/results/frozen_predictor_metrics.csv,R2,,False
+frozen.DEAP.train_only.y_true.R2,0.760182121486267,0.760,src/outputs/leakage/train_only_revision/results/frozen_predictor_metrics.csv,R2,,False
+frozen.DEAP.train_only_real_nodes.y_true.R2,0.7486838354103206,0.749,src/outputs/leakage/train_only_revision/results/frozen_predictor_metrics.csv,R2,,False
+frozen.RandomForestRegressor.archived_full.y_true_archived.R2,0.9477376840527466,0.948,src/outputs/leakage/train_only_revision/results/frozen_predictor_metrics.csv,R2,,False
+frozen.RandomForestRegressor.train_only.y_true_archived.R2,0.9415332592232044,0.942,src/outputs/leakage/train_only_revision/results/frozen_predictor_metrics.csv,R2,,False
+frozen.RandomForestRegressor.archived_full.y_true.R2,0.9378952529875522,0.938,src/outputs/leakage/train_only_revision/results/frozen_predictor_metrics.csv,R2,,False
+frozen.RandomForestRegressor.train_only.y_true.R2,0.9344841397743034,0.934,src/outputs/leakage/train_only_revision/results/frozen_predictor_metrics.csv,R2,,False
+frozen.RandomForestRegressor.train_only_real_nodes.y_true.R2,0.9189385503286922,0.919,src/outputs/leakage/train_only_revision/results/frozen_predictor_metrics.csv,R2,,False
+metafeatures.changed.class_ent,250,250,src/outputs/leakage/train_only_revision/results/metafeatures.csv,train_only versus recomputed_full,rtol=1e-10; atol=1e-12; 250 units,False
+metafeatures.changed.eq_num_attr,250,250,src/outputs/leakage/train_only_revision/results/metafeatures.csv,train_only versus recomputed_full,rtol=1e-10; atol=1e-12; 250 units,False
+metafeatures.changed.gravity,250,250,src/outputs/leakage/train_only_revision/results/metafeatures.csv,train_only versus recomputed_full,rtol=1e-10; atol=1e-12; 250 units,False
+metafeatures.changed.inst_to_attr,250,250,src/outputs/leakage/train_only_revision/results/metafeatures.csv,train_only versus recomputed_full,rtol=1e-10; atol=1e-12; 250 units,False
+metafeatures.changed.nr_attr,0,0,src/outputs/leakage/train_only_revision/results/metafeatures.csv,train_only versus recomputed_full,rtol=1e-10; atol=1e-12; 250 units,False
+metafeatures.changed.nr_bin,4,4,src/outputs/leakage/train_only_revision/results/metafeatures.csv,train_only versus recomputed_full,rtol=1e-10; atol=1e-12; 250 units,False
+metafeatures.changed.nr_class,0,0,src/outputs/leakage/train_only_revision/results/metafeatures.csv,train_only versus recomputed_full,rtol=1e-10; atol=1e-12; 250 units,False
+metafeatures.changed.nr_cor_attr,82,82,src/outputs/leakage/train_only_revision/results/metafeatures.csv,train_only versus recomputed_full,rtol=1e-10; atol=1e-12; 250 units,False
+metafeatures.changed.nr_inst,250,250,src/outputs/leakage/train_only_revision/results/metafeatures.csv,train_only versus recomputed_full,rtol=1e-10; atol=1e-12; 250 units,False
+metafeatures.changed.nr_norm,36,36,src/outputs/leakage/train_only_revision/results/metafeatures.csv,train_only versus recomputed_full,rtol=1e-10; atol=1e-12; 250 units,False
+metafeatures.changed.nr_outliers,45,45,src/outputs/leakage/train_only_revision/results/metafeatures.csv,train_only versus recomputed_full,rtol=1e-10; atol=1e-12; 250 units,False
+metafeatures.changed.ns_ratio,250,250,src/outputs/leakage/train_only_revision/results/metafeatures.csv,train_only versus recomputed_full,rtol=1e-10; atol=1e-12; 250 units,False
+nodes.AdaBoost.capped_nodes,25.0,25.0,src/outputs/leakage/train_only_revision/results/proc_units_measured.csv,capped_nodes,median; train_only,False
+nodes.AdaBoost.measured_nodes,75.0,75.0,src/outputs/leakage/train_only_revision/results/proc_units_measured.csv,measured_nodes,median; train_only,False
+nodes.Bagging.capped_nodes,283200.0,283200.0,src/outputs/leakage/train_only_revision/results/proc_units_measured.csv,capped_nodes,median; train_only,False
+nodes.Bagging.measured_nodes,795.0,795.0,src/outputs/leakage/train_only_revision/results/proc_units_measured.csv,measured_nodes,median; train_only,False
+nodes.DT.capped_nodes,1023.0,1023.0,src/outputs/leakage/train_only_revision/results/proc_units_measured.csv,capped_nodes,median; train_only,False
+nodes.DT.measured_nodes,40.0,40.0,src/outputs/leakage/train_only_revision/results/proc_units_measured.csv,measured_nodes,median; train_only,False
+nodes.ExtraTree.capped_nodes,1023.0,1023.0,src/outputs/leakage/train_only_revision/results/proc_units_measured.csv,capped_nodes,median; train_only,False
+nodes.ExtraTree.measured_nodes,117.0,117.0,src/outputs/leakage/train_only_revision/results/proc_units_measured.csv,measured_nodes,median; train_only,False
+nodes.ExtraTrees.capped_nodes,391625.0,391625.0,src/outputs/leakage/train_only_revision/results/proc_units_measured.csv,capped_nodes,median; train_only,False
+nodes.ExtraTrees.measured_nodes,13104.0,13104.0,src/outputs/leakage/train_only_revision/results/proc_units_measured.csv,measured_nodes,median; train_only,False
+nodes.HistGradientBoosting.capped_nodes,197950.0,197950.0,src/outputs/leakage/train_only_revision/results/proc_units_measured.csv,capped_nodes,median; train_only,False
+nodes.HistGradientBoosting.measured_nodes,3463.0,3463.0,src/outputs/leakage/train_only_revision/results/proc_units_measured.csv,measured_nodes,median; train_only,False
+nodes.RF.capped_nodes,163150.0,163150.0,src/outputs/leakage/train_only_revision/results/proc_units_measured.csv,capped_nodes,median; train_only,False
+nodes.RF.measured_nodes,1977.0,1977.0,src/outputs/leakage/train_only_revision/results/proc_units_measured.csv,measured_nodes,median; train_only,False
+pareto.positive.8.R2,0.266001472217631,0.266,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,R2,mean over all three search seeds,False
+pareto.positive.8.MAE,0.20096375750668985,0.201,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,MAE,mean over all three search seeds,False
+pareto.positive.8.mean_selected_nodes,6.2,6.20,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,mean_selected_nodes,mean over all three search seeds,False
+pareto.all.8.R2,0.21485988844210657,0.215,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,R2,mean over all three search seeds,False
+pareto.all.8.MAE,0.24142117496145166,0.241,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,MAE,mean over all three search seeds,False
+pareto.all.8.mean_selected_nodes,7.333333333333333,7.33,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,mean_selected_nodes,mean over all three search seeds,False
+pareto.positive.16.R2,0.33924994045040097,0.339,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,R2,mean over all three search seeds,False
+pareto.positive.16.MAE,0.18074407066410528,0.181,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,MAE,mean over all three search seeds,False
+pareto.positive.16.mean_selected_nodes,11.666666666666666,11.67,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,mean_selected_nodes,mean over all three search seeds,False
+pareto.all.16.R2,0.27669194643393363,0.277,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,R2,mean over all three search seeds,False
+pareto.all.16.MAE,0.22277684073763537,0.223,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,MAE,mean over all three search seeds,False
+pareto.all.16.mean_selected_nodes,13.0,13.00,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,mean_selected_nodes,mean over all three search seeds,False
+pareto.positive.32.R2,0.35127629272366967,0.351,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,R2,mean over all three search seeds,False
+pareto.positive.32.MAE,0.17858882687184963,0.179,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,MAE,mean over all three search seeds,False
+pareto.positive.32.mean_selected_nodes,17.866666666666667,17.87,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,mean_selected_nodes,mean over all three search seeds,False
+pareto.all.32.R2,0.324377797724124,0.324,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,R2,mean over all three search seeds,False
+pareto.all.32.MAE,0.21383505936466454,0.214,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,MAE,mean over all three search seeds,False
+pareto.all.32.mean_selected_nodes,22.2,22.20,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,mean_selected_nodes,mean over all three search seeds,False
+pareto.positive.64.R2,0.35587942013294294,0.356,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,R2,mean over all three search seeds,False
+pareto.positive.64.MAE,0.17706480943614888,0.177,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,MAE,mean over all three search seeds,False
+pareto.positive.64.mean_selected_nodes,24.933333333333334,24.93,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,mean_selected_nodes,mean over all three search seeds,False
+pareto.all.64.R2,0.3406136993258337,0.341,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,R2,mean over all three search seeds,False
+pareto.all.64.MAE,0.21005436157609494,0.210,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,MAE,mean over all three search seeds,False
+pareto.all.64.mean_selected_nodes,31.333333333333332,31.33,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,mean_selected_nodes,mean over all three search seeds,False
+pareto.positive.128.R2,0.35588351795171214,0.356,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,R2,mean over all three search seeds,False
+pareto.positive.128.MAE,0.1767608895155357,0.177,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,MAE,mean over all three search seeds,False
+pareto.positive.128.mean_selected_nodes,28.73333333333333,28.73,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,mean_selected_nodes,mean over all three search seeds,False
+pareto.all.128.R2,0.33787550444128095,0.338,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,R2,mean over all three search seeds,False
+pareto.all.128.MAE,0.2094793633030995,0.209,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,MAE,mean over all three search seeds,False
+pareto.all.128.mean_selected_nodes,43.93333333333334,43.93,src/outputs/pareto/operon_array_layout_v1/results/error_complexity.csv,mean_selected_nodes,mean over all three search seeds,False
+derivative.d_gravity.negative,4527,"4\,527",src/outputs/model_evaluation/final/positive/diagnostics/directional/hroch_test_derivatives.csv,d_gravity,historical 4665 test rows,False
+derivative.d_gravity.positive,138,138,src/outputs/model_evaluation/final/positive/diagnostics/directional/hroch_test_derivatives.csv,d_gravity,historical 4665 test rows,False
+derivative.d_gravity.zero,0,0,src/outputs/model_evaluation/final/positive/diagnostics/directional/hroch_test_derivatives.csv,d_gravity,historical 4665 test rows,False
+derivative.d_nr_outliers.negative,2736,"2\,736",src/outputs/model_evaluation/final/positive/diagnostics/directional/hroch_test_derivatives.csv,d_nr_outliers,historical 4665 test rows,False
+derivative.d_nr_outliers.positive,0,0,src/outputs/model_evaluation/final/positive/diagnostics/directional/hroch_test_derivatives.csv,d_nr_outliers,historical 4665 test rows,False
+derivative.d_nr_outliers.zero,1929,"1\,929",src/outputs/model_evaluation/final/positive/diagnostics/directional/hroch_test_derivatives.csv,d_nr_outliers,historical 4665 test rows,False
+derivative.hroch_gt_one,138,138,src/outputs/model_evaluation/final/positive/diagnostics/directional/hroch_test_derivatives.csv,prediction_raw,greater than one,False

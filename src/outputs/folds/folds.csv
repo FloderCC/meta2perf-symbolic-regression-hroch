@@ -1,0 +1,66 @@
+Dataset,fold
+5G_Slicing,3
+ASNM-CDX-2009,2
+Airline Passenger Satisfaction,1
+Apple Quality,0
+Auction Verification,1
+Balance Scale,1
+Bank Dataset,3
+Bank Marketing,0
+BoTNeTIoT-L01,1
+Body performance,0
+Breast Cancer,2
+CDC Diabetes Health Indicators,4
+Car Evaluation,4
+Car Insurance Data,0
+Chronic kidney disease,3
+Cirrhosis Patient Survival Prediction,3
+Congressional Voting,3
+Cryotherapy,4
+Customer Segmentation Classification,2
+DDOS-ANL,0
+DeepSlice,2
+Depression,3
+Dermatology,4
+Diabetes,4
+Differentiated Thyroid Cancer Recurrence,2
+Disease Symptoms and Patient Profile,2
+Employee Future,2
+Engineering Placements,0
+Eye State,1
+Gender Recognition by Voice,1
+Haberman Survival,1
+Heart Failure Prediction,0
+Heart attack possibility,3
+Home Loan Approval,4
+IoT-APD,1
+IoT-DNL,1
+IoTID20,4
+Iris,0
+KPI-KQI,3
+MAGIC Gamma Telescope,2
+Mammographic Mass,2
+Milk Quality Prediction,2
+Mushroom,4
+NATICUSdroid,3
+NHANES,1
+NSL-KDD,2
+NSR,3
+Pistachio types detection,1
+Predict Students Dropout and Academic Success,1
+Pulsar,2
+QoS-QoE,4
+RT-IoT2022,0
+Rain in Australia,3
+Secondary Mushroom,0
+Social Network Ads,0
+Startup Success Prediction,2
+Student Stress Factors,4
+Students Performance Dataset,4
+TUNADROMD,1
+Tic-Tac-Toe Endgame,0
+UNAC,4
+Water Quality and Potability,4
+World Air Quality Index by City and Coordinates,3
+X-IIoTID,3
+Z-Alizadeh Sani,0

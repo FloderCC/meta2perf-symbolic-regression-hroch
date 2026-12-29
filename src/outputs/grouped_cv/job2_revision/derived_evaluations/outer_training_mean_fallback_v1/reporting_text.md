@@ -1,0 +1,7 @@
+# Manuscript disclosure
+
+After detecting nonfinite predictions on the outer test sets, we added a prediction fallback: a nonfinite output is replaced with the mean MCC of the corresponding outer-training fold and population. The same rule applies to every DEAP case and every other evaluated method. Selected expressions, fitted constants and configurations are preserved. Primary results include all held-out rows with the fallback; secondary finite-only results exclude the failed rows and are optimistic because they condition on prediction validity. Failure rates are reported as a limitation of expression generalization. This is a post-hoc protocol amendment, not the unchanged prespecified evaluation.
+
+# Response to reviewers
+
+We explicitly report the nonfinite prediction counts and rates by fold, population and dataset. After detecting nonfinite predictions on the outer test sets, we added a prediction fallback: a nonfinite output is replaced with the mean MCC of the corresponding outer-training fold and population. The same rule applies to every DEAP case and every other evaluated method. Selected expressions, fitted constants and configurations are preserved. Primary results include all held-out rows with the fallback; secondary finite-only results exclude the failed rows and are optimistic because they condition on prediction validity. Failure rates are reported as a limitation of expression generalization. This is a post-hoc protocol amendment, not the unchanged prespecified evaluation.

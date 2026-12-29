@@ -1,0 +1,14 @@
+descriptor,code,label,observed_rows
+model_type,0,Linear,8075
+model_type,1,Probabilistic,3230
+model_type,2,Tree-Based,3230
+model_type,3,Ensemble,8075
+model_type,4,Neural Network,3226
+regularization,0,None,12278
+regularization,1,laplace,1615
+regularization,2,l1,1815
+regularization,3,l2,9804
+regularization,4,elasticnet,324
+inference_complexity,0,O(log(m)),9690
+inference_complexity,1,O(m),16146
+inference_complexity,2,O(n * m),0

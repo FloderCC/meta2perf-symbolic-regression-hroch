@@ -1,5 +1,22 @@
 # Reproducibility and validity notes
 
+For the revised manuscript, start with [publication and verification](publication-release.md).
+The sections below preserve earlier protocols and conditional historical
+comparisons; the nested dataset-grouped study is the primary revised evaluation.
+
+## All-MCC revision experiment
+
+The separate all-MCC row-wise/conditional LODO workflow is implemented in
+`src.experiments.all_mcc.evaluate_rowwise_lodo` (supervisor Job 1). Its bundled
+`reference_hyperparameters.json` preserves the historical joint-input settings
+byte-for-byte, with their original location recorded in each prepared study.
+Source code, input/configuration hashes, package versions, split row IDs,
+Slurm ledgers and per-task completion artifacts accompany each production run.
+See [All-MCC evaluation](all-mcc-evaluation.md) for the commands, SFTP file list,
+smoke tests, approved nonfinite-prediction rule and conditional-LODO limitation.
+Production execution is complete; see the collected evidence and the
+[publication verification guide](publication-release.md).
+
 ## Archived artifacts
 
 The repository includes the complete derived meta-dataset used by the
@@ -91,7 +108,29 @@ cover its keys completely; the final join checks both coverages and enforces
 many-to-one descriptor matching. Partial outputs are retained and cannot be
 mistaken for completed tables or silently reused in another preparation run.
 
+## Dataset-grouped folds
+
+Run `python -m src.pipeline.create_folds` from the repository root. The input is
+`src/outputs/metadataset/archived/dataset_metafeatures.csv`; the default output
+directory is `src/outputs/folds/`. The supervisor's structural stratification
+functions are retained in `src/utils/meta_dataset_folds.py`.
+
+The current provisional assignment has five folds of 13 original datasets,
+numbered 0 to 4, with seed 42 and swap refinement disabled. Creation uses the
+12 dataset meta-features at full sample size, not MCC or classifier descriptors.
+All sampling fractions, seeds and classifiers of a dataset inherit its fold.
+The existing assignment must be reused across evaluation populations and methods.
+
+The only output file is `src/outputs/folds/folds.csv`, with columns `Dataset`
+and `fold`. Fold-size and meta-feature balance diagnostics are printed to the
+terminal. Existing output directories are protected against overwrite; use
+`--out-dir <empty-directory>` for an independent reproduction.
+
 ## GP selection and fixed-equation analyses
+
+The revision's dataset-grouped split and Day-1 timing pilot are documented in
+[Grouped evaluation](grouped-evaluation.md). That pilot uses an isolated
+inner-training-only input and does not reuse historical populations or equations.
 
 The GP sequence is screening (up to 300 configurations, 100 generations each),
 top-10 refinement (500 generations) and independent long runs (5000 generations

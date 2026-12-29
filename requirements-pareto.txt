@@ -1,0 +1,2 @@
+# Install into a private target directory with --no-deps; preserve the active venv.
+pyoperon==0.6.2

@@ -9,6 +9,7 @@ Source modules, datasets, caches and generated artifacts are organized under
 |---|---|
 | `pipeline/` | Base-classifier tuning, held-out evaluation, dataset meta-features, meta-dataset construction and final meta-model evaluation. |
 | `experiments/hroch/` | HROCH symbolic-regression training. |
+| `experiments/grouped_cv/` | Fixed dataset-grouped splits and the Day-1 DEAP timing pilot; see [Grouped evaluation](grouped-evaluation.md). |
 | `experiments/baselines/` | Training-only reference-configuration selection and meta-regressor comparison. |
 | `experiments/genetic_programming/` | GP hyperparameter screening, refinement and three configured long runs. |
 | `experiments/recalibration/` | Fixed-equation leave-one-dataset-out coefficient recalibration. |
@@ -22,7 +23,21 @@ Source modules, datasets, caches and generated artifacts are organized under
 classifier, seed, fraction and split settings. Package `__init__.py` files allow
 entry points to be invoked with `python -m` from the repository root.
 
-## Current entry points
+## Revision workflows
+
+| Module | Purpose |
+|---|---|
+| `experiments/all_mcc/evaluate_rowwise_lodo.py` | All-MCC row-wise and conditional LODO evaluation |
+| `experiments/grouped_cv/` | Nested dataset-grouped HROCH, DEAP and reference regression |
+| `experiments/descriptor_robustness/evaluate_codes.py` | Descriptor perturbations and ablations |
+| `experiments/leakage_audit/evaluate_train_only.py` | Train-only feature and classifier audit |
+| `analysis/model_selection/evaluate_rankings.py` | Stored-prediction ranking, noise and sensitivity |
+| `experiments/pareto_front/recover_array_layout.py` | Recovered exploratory Operon study |
+
+The public summary and full archive layout are documented in
+[publication and verification](publication-release.md).
+
+## Historical and shared entry points
 
 Paths below are relative to `src`; invoke modules with `python -m` from the
 repository root.
@@ -32,6 +47,7 @@ repository root.
 | `pipeline/tune_base_classifiers.py` | Tune base classifiers on each task. |
 | `pipeline/evaluate_base_classifiers.py` | Evaluate the selected base classifiers. |
 | `pipeline/extract_dataset_metafeatures.py` | Extract dataset descriptors. |
+| `pipeline/create_folds.py` | Create dataset-grouped folds from dataset_metafeatures.csv using the supervisor's structural stratification algorithm. |
 | `pipeline/build_meta_dataset.py` | Join dataset descriptors, model descriptors and MCC targets. |
 | `pipeline/evaluate_meta_models.py` | Evaluate symbolic and reference predictors, LODO and diagnostics. |
 | `experiments/hroch/train.py` | Search for a HROCH symbolic expression. |
@@ -76,6 +92,7 @@ Existing artifacts are stored under these paths, relative to `src/outputs`:
 | Output | Location |
 |---|---|
 | Four preparation/meta-dataset tables | `metadataset/archived/` |
+| Current dataset-fold assignment | `folds/folds.csv` |
 | Completed final meta-model evaluation | `model_evaluation/final/` |
 | HROCH log | `hroch/archived/run.log` |
 | Dataset-only reference-regressor log | `baselines/dataset_only/archived/run.log` |

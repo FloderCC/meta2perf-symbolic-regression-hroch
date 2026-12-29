@@ -1,0 +1,71 @@
+{
+  "complete": true,
+  "model_training": false,
+  "slurm_submission": false,
+  "scope": "Artifact integrity, realized budgets, grouped fit membership and prediction-policy coverage; see the separate protocol/manuscript audit.",
+  "verification_counts": {
+    "job1": {
+      "collected_outputs": 21,
+      "source_tasks": 594,
+      "task_outputs": 1258,
+      "coverage": {
+        "rowwise": {
+          "methods": 11,
+          "rows_per_method": 5168,
+          "nonpositive_per_method": 498
+        },
+        "lodo": {
+          "methods": 11,
+          "rows_per_method": 25836,
+          "nonpositive_per_method": 2513
+        }
+      }
+    },
+    "job3": {
+      "collected_outputs": 11,
+      "source_tasks": 194,
+      "task_outputs": 388,
+      "permutation_draws_per_code_and_population": 30
+    },
+    "job4": {
+      "collected_outputs": 8,
+      "source_tasks": 4251,
+      "task_outputs": 16752,
+      "paired_classifier_configurations": 4000,
+      "finite_train_only_metafeatures": 3000
+    },
+    "ranking": {
+      "collected_outputs": 13,
+      "source_tasks": 0,
+      "task_outputs": 0,
+      "finite_difference_feature_fold_records": 190
+    },
+    "pareto": {
+      "collected_outputs": 13,
+      "source_tasks": 30,
+      "task_outputs": 240,
+      "reported_population_seed_cap_combinations": 30
+    },
+    "job2": {
+      "collected_outputs": 14,
+      "recorded_sources": 969,
+      "actual_tasks": {
+        "baseline": 60,
+        "deap": 30,
+        "hroch": 20,
+        "select_deap": 10
+      },
+      "prediction_models": 90,
+      "prediction_rows": 442431,
+      "rows_per_method": {
+        "all": 25836,
+        "positive": 23323
+      },
+      "nonfinite_replacements": {
+        "all": 281,
+        "positive": 271
+      }
+    },
+    "unique_files_hashed": 24769
+  }
+}

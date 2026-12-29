@@ -161,7 +161,7 @@ def plot_symbolic(targets, predictions, path, scope):
     upper = max(1, *(float(np.max(p)) for p in predictions.values())) + .03
     for ax, name in zip(axes, EQUATIONS):
         p = predictions[name]
-        ax.scatter(targets, p, s=8, alpha=.23, edgecolors="none", rasterized=True)
+        ax.scatter(targets, p, s=8, alpha=.23, edgecolors="none", rasterized=False)
         ax.plot([lower, upper], [lower, upper], "--", color="#B44135", lw=1.2)
         ax.set(xlabel="Observed MCC", title=name,
                xlim=(lower, upper), ylim=(lower, upper))
@@ -172,7 +172,7 @@ def plot_symbolic(targets, predictions, path, scope):
     axes[0].set_ylabel("Predicted MCC (raw)")
     fig.tight_layout()
     fig.savefig(path.with_suffix(".pdf"))
-    fig.savefig(path.with_suffix(".png"), dpi=160)
+    fig.savefig(path.with_suffix(".png"), dpi=300)
     plt.close(fig)
 
 

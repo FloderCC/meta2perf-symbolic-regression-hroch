@@ -1,0 +1,29 @@
+{
+  "identical_files": [
+    "revision_values.csv",
+    "revision_values.tex",
+    "figures/correlations_both_populations.png",
+    "figures/grouped_deap_sensitivity.png",
+    "figures/grouped_predictions.png",
+    "figures/nested_protocol.png",
+    "figures/pareto_error_complexity.png",
+    "tables/all_mcc.tex",
+    "tables/code_sensitivity.tex",
+    "tables/fallback_counts.tex",
+    "tables/finite_only.tex",
+    "tables/frozen_predictors.tex",
+    "tables/grouped_primary.tex",
+    "tables/grouped_raw_clipped.tex",
+    "tables/historical_lodo.tex",
+    "tables/leakage_datasets.tex",
+    "tables/metafeature_changes.tex",
+    "tables/nonpositive.tex",
+    "tables/nonpositive_counts.tex",
+    "tables/pareto.tex",
+    "tables/per_classifier.tex",
+    "tables/ranking.tex",
+    "tables/tree_nodes.tex",
+    "tables/within_dataset.tex"
+  ],
+  "count": 24
+}

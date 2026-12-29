@@ -1,0 +1,11 @@
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+scikit-learn==1.9.1
+deap==1.4.4
+pyBlindOpt==0.5.0
+EmptySpaceSearch==0.7.1
+torann==0.5.1
+tqdm==4.70.1
+joblib==1.6.0
+threadpoolctl==3.7.0
